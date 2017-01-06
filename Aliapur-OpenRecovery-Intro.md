@@ -1,8 +1,4 @@
-### This wiki is dedicated to the Aliapur's community focus on Open Recovery of used tyres
-
-[Aliapur](https://www.aliapur.fr) is the leader company in the field of recovering used tyres in France. It is a Public Limited Company whose founding members are Bridgestone, Continental, Dunlop Goodyear, Kléber, Michelin and Pirelli.
-
-Aliapur’s aim is to **neutralise the environmental hazards** brought about by the presence of used tyres in France. In the long term, their purpose is to create a balanced industrial economy founded on the basis of 2 fundamental principles: **environmental efficiency and economic balance**.
+[Aliapur](https://www.aliapur.fr)’s aim is to **neutralise the environmental hazards** brought about by the presence of used tyres in France. In the long term, their purpose is to create a balanced industrial economy founded on the basis of 2 fundamental principles: **environmental efficiency and economic balance**.
 
 
 Aliapur is responsible for satisfying the environmental obligations of its customers by taking care of ensuring the appropriate processing of used tyres in France, that is:
