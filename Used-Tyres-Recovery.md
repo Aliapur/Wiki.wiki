@@ -1,0 +1,18 @@
+## 3 Mains Recovery methods
+
+### Re-use or retreading
+Re-use is the driving force behind all recycling actions. It corresponds to extending the lifespan of a product in order to avoid its transformation into waste. The product is re-used as is or after repairs that allow it to be used safely. 16% of end-of-life tyres collected every year by the Aliapur sector are destined for re-use.
+
+### Material recycling
+Material recycling is processing and transforming end-of-life tyres, making possible new use in another form, for example as shred, granulate or powder. For small quantities, it may also refer to whole tyres, used in particular in certain applications in Public Works. More than 39% of end-of-life tyres collected every year by the Aliapur sector are destined for material recycling.
+
+5 kind of products:
+
+* Shred
+* Granulate
+* Powder
+* Textile fibres
+* Wire
+
+### Energy Recovery
+Energy recovery is essentially the use of end-of-life tyre shred or whole tyres as a replacement fuel for the production of energy. This energy is used to provide heat and/or electricity. It is thus the calorific value of the tyre that is sought when the tyre is burnt. 45% of end-of-life tyres collected every year by the Aliapur sector are destined for energy recovery.
