@@ -1,4 +1,4 @@
-The use of [[end-of-life tyre granulate|Powder & Granulates]] in acoustic applications satisfies a dual need: the recycling of end-of-life tyres and the reduction in noise pollution.
+The use of [[end-of-life tyre granulate|Rubber Powder & Granulates]] in acoustic applications satisfies a dual need: the recycling of end-of-life tyres and the reduction in noise pollution.
 
 The acoustic properties of ELT granulate have made it possible to develop a range of products. These products range from those that filter and absorb vibrations such as acoustic mats, to those that make use of the properties such as acoustic screens.
 
