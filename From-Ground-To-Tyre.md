@@ -4,4 +4,4 @@ If you want to discover how tyres are made look at these great videos:
 
 English : [How It's Made](https://www.youtube.com/watch?v=1o9mVZxoayA)
 
-French : [C'est pas Sorcier](https://www.youtube.com/watch?v=kdP30T74oZE)
+French : [C'est pas Sorcier](https://www.youtube.com/watch?v=XQvUasbApKM)
