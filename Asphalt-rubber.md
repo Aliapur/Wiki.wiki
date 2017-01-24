@@ -3,7 +3,7 @@ noise pollution of vehicles, an additional decrease in road traffic noise can
 also come from new approaches in the construction of coated road surfaces.
 
 # Asphalt Rubber
-End-of-life tyre powder, once incorporated into bitumen or associated with
+[[End-of-life tyre powder|Rubber Powder & Granulates]], once incorporated into bitumen or associated with
 coated products, makes it possible to improve the acoustic characteristics of
 the coated product, as well as its resistance to cracking caused by freezing and
 thawing. Similarly, it enhances the adherence of vehicles.
