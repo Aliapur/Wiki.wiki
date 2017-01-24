@@ -3,7 +3,13 @@ The only difference between powder and granulates is the granulometry, and here 
 * For granulates, the size of the pieces varies between 0.8 and 20 mm
 * For powder, the size of the particles varies between 10 µm and 0.8 mm
 
-[[/pictures/Granulats.jpg|alt=granulates]]
+**Granulates:**
+
+[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/Granulats.jpg|heihgt=150px]]
+
+**Powder:**
+
+[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/poudrette%20.jpg|heihgt=150px]]
 
 # Applications
 Granulates have been used in several applications, alone or in combination with other materials:
