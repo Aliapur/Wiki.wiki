@@ -1,6 +1,6 @@
 ![](https://github.com/RatZillaS/Aliapur/blob/master/pictures/logo_en.png)
 
-[Aliapur](https://www.aliapur.fr)’s aim is to **neutralise the environmental hazards** brought about by the presence of used tyres in France. In the long term, their purpose is to create a balanced industrial economy founded on the basis of 2 fundamental principles: **environmental efficiency and economic balance**.
+[Aliapur](https://www.aliapur.fr)’s aim is to **neutralise the environmental hazards** brought about by the presence of end-of-life tyres in France. In the long term, their purpose is to create a balanced industrial economy founded on the basis of 2 fundamental principles: **environmental efficiency and economic balance**.
 
 
 Aliapur is responsible for satisfying the environmental obligations of its customers by taking care of ensuring the appropriate processing of used tyres in France, that is:
