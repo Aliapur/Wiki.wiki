@@ -24,6 +24,7 @@ Primary shredding consists of tearing or fragmenting operations on end-of-life t
 |                               | 18.9                  | 28.0          | [(Aliapur, 2015)](https://www.aliapur.fr/pdf/utilisation\_des\_pneus\_usages\_comme\_combustibles\_alternatifs\_valeurs\_de\_references\_categories\_abc\_et\_d\_2015.pdf) |
 
 ## Chemical composition
+The following chemical compositions are extracted from an [Aliapur report (French, 2015)](https://www.aliapur.fr/pdf/utilisation\_des\_pneus\_usages\_comme\_combustibles\_alternatifs\_valeurs\_de\_references\_categories\_abc\_et\_d\_2015.pdf)
 
 ### Main elements (\>1 %)
 
