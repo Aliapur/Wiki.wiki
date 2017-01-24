@@ -4,4 +4,4 @@ The acoustic properties of ELT granulate have made it possible to develop a rang
 
 Another application also consists in mixing the granulate with concrete to produce the sound barriers that are typically found along the length of motorways (companies SEGEX and RINCENT BTP).
 
-For more information, [here is a report](https://www.aliapur.fr/pdf/Granulats%20en%20application%20acoustique.pdf) to a study on acoustic walls.
+For more information, [here is a report](https://www.aliapur.fr/pdf/Granulats%20en%20application%20acoustique.pdf) (in French) to a study on acoustic screens.
