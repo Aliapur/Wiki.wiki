@@ -3,6 +3,23 @@ The only difference between powder and granulates is the granulometry, and here 
 * For granulates, the size of the pieces varies between 0.8 and 20 mm
 * For powder, the size of the particles varies between 10 µm and 0.8 mm
 
+# Applications
+Granulates have been used in several applications, alone or in combination with other materials:
+* Anti-vibration
+* Equestrian floors
+* Shock-absorbing mats
+* Rail filler block system
+* Sports surfaces
+* Synthetic turf
+* Urban playground
+* Moulded objects
+* Urban furniture
+* Wheels
+* Concrete
+* Acoustic screens
+* Filtration of waste water
+* Car parts
+
 # Properties
 ## Physical properties
 
