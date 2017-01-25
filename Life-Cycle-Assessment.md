@@ -51,12 +51,11 @@ Every tonne of end-of-life tyres recovered corresponds to savings of:
 
 * Synthetic turf: 70% of the annual energy consumption of an average French citizen;
 * Moulded objects: 70% of the annual water consumption of an average French citizen;
-* Cement works: 20% of the annual CO2 emissions of an average French citizen;
+* Cement works: 20% of the annual CO<sub>2</sub> emissions of an average French citizen;
 * Steelworks: 50% of the annual energy consumption of an average French citizen;
-* Urban heating: 10% of the annual CO2 emissions of an average French citizen;
+* Urban heating: 10% of the annual CO<sub>2</sub> emissions of an average French citizen;
 * Equestrian floor: 50% of the annual water consumption of an average French citizen.
 
-The results of the LCA were presented in Paris on 2 February 2010.
 
 # Documents
 
