@@ -28,6 +28,8 @@ As the aim was to satisfy the expectations of users, the 3 following essential c
 
 ## ASM athletics track (2012)
 
+[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/Piste_Athl%C3%A9.jpg | height=200px]]
+
 After a validation phase in a laboratory, this project was selected by the [ASM](http://www.asm-omnisports.com/) athletics club for its new athletics track at the Gauthière stadium in Clermont Ferrand.
 
 A track was thus manufactured: a 400 m circuit, with 6 lanes (including one straight line), a half-circle for the high jump area, as well as a runway for long jump and triple jump. (Total area: 3,900m².) 
