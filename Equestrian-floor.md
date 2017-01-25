@@ -1,0 +1,5 @@
+The research for the design of an equestrian floor based on [[tyre granulate|Rubber Powder & Granulates]] associated Aliapur and [ADEME](http://www.ademe.fr/) with the [CSTB](http://www.cstb.fr/) (Scientific and technical centre for the construction industry) in Nantes, the company [Sportingsols](http://www.sportingsols.com/) and the Vallet equestrian centre (Loire-Atlantique) for 4 years. The research made it possible to develop an innovative school floor that is adapted as much to the constraints of the frequent use made by learners as to the requirements of competition level and training.
+
+The floor is composed of a layer of granulate bound with resin and covered with a layer of loose granulate. It combines the qualities of shock absorption, flexibility and elasticity, providing the horses with good impetus and limiting the impact of falls. Unlike the sand used in riding schools which gives off a lot of dust, the granulate floor does not require any watering, making it possible to make considerable savings in horse shoes.
+
+A video is available [here](https://www.youtube.com/watch?v=jvhv3xCcGbg) (French)
