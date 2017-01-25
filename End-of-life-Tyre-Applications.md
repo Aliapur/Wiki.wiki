@@ -1,5 +1,6 @@
 # Material recycling
 
+* [[3D printing|3D printing]]
 * [[Acoustic screens|Acoustic screens]]
 * [[Asphalt rubber|Asphalt rubber]]
 * [[Athletics tracks - sports facilities|Athletics tracks]]
