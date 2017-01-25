@@ -10,7 +10,7 @@ The history of track and field sports dates back to Antiquity and has used succe
 
 This period also corresponds to the invention of EPDM (ethylene propylene diene monomer) which was very quickly and widely used in the form of granulate in the composition of sports surfaces in the 1970s until today, particularly as this type of track is coloured in the mass and the red colour (despite the fact that tracks are now made in blue or bicoloured) has become a sort of “reference” in the field.
 
-The association of two components (polyurethane resin and EPDM granulate) was thus used as the basis for the design of athletics tracks for a great many manufacturers, who took part in preparing reference standards in this sector of activity. These standards are now known as EN 14877 (European standard relating to athletics tracks) and NF P 90 127 (the French standard for sports facilities – who more often than not equip secondary and high schools).
+The association of two components (polyurethane resin and EPDM granulate) was thus used as the basis for the design of athletics tracks for a great many manufacturers, who took part in preparing reference standards in this sector of activity. These standards are now known as EN 14877 (European standard relating to athletics tracks) and NF P90-127 (French standard for sports facilities – used in secondary and high schools).
 
 # Use of rubber granulates
 
