@@ -12,10 +12,9 @@
 * [[Playgrounds|Playgrounds]]
 * [[Quarries|Quarries]]
 * [[Rail filler block systems|Rail filler block systems]]
-* Recycling of wire
 * [[Retaining walls|Retaining walls]]
-* Steelworks
-* Synthetic turf
+* [[Steelworks|Steelworks]]
+* [[Synthetic turf|Synthetic turf]]
 
 # Energy recovery
 
