@@ -6,11 +6,11 @@ Primary shredding consists of tearing or fragmenting operations on end-of-life t
 
 # Main applications
 
-* Cement works (alternative fuel)
-* Steelworks
-* Foundries
+* [[Cement works|Cement works]] (alternative fuel)
+* [[Steelworks|Steelworks]]
+* [[Foundries|Foundries]]
 * [[Granulation|Granulation]]
-* Urban heating
+* [[Urban heating|Urban heating]]
 
 # Properties
 
