@@ -1,0 +1,10 @@
+Metallic Wire is recovered when the end-of-life tyres during the [[granulation process|Granulation]].
+After several successive shredding stages, the wire and textile fibres are separated from the elastomeric phase ([[rubber|Rubber Powder & Granulates]]). The wire is then extracted by means of magnetic separation.
+
+Metallic wire is of real interest for recycling, essentially in the steel industry.
+
+**Composition:**
+* Mainly steel
+* Between 2% and 20% of residual rubber
+
+<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/m%C3%A9tal.jpg" height="300">
