@@ -63,3 +63,5 @@ Both these industrial experiences now open the way for technology that is favour
 ### Further information
 
 A [video](https://www.youtube.com/watch?v=R1AM3FblIQk&t=1s) explains the use of shreds in steelworks (Aliapur).
+
+<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/acierie.jpg" height="300">
