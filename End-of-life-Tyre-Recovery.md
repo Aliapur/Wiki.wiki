@@ -15,7 +15,7 @@ Material recycling is processing and transforming end-of-life tyres, making poss
 * Metallic wires
 
 ### Energy Recovery
-Energy recovery is essentially the use of end-of-life tyre shred or whole tyres as a replacement fuel for the production of energy. This energy is used to provide heat and/or electricity. It is thus the calorific value of the tyre that is sought when the tyre is burnt. **43.5%** of end-of-life tyres collected every year by the Aliapur sector are destined for energy recovery.
+Energy recovery is essentially the use of end-of-life tyre shred or whole tyres as a replacement fuel for the production of energy. This energy is used to provide heat and/or electricity. It is thus the calorific value of the tyre that is sought when the tyre is burnt. **43.5%** of end-of-life tyres collected in 2015 by the Aliapur sector were destined for energy recovery.
 
 ### Summary (Aliapur, 2015)
 
