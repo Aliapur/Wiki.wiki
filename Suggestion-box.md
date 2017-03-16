@@ -6,6 +6,6 @@ In order to help the potential makers, try to be as precise as possible in your 
 ### List
 * [[Solar pneus|Idea : "Solar pneus"]]
 * Rubber ways
-* Urban guard
+* [[Urban guard|Idea : "Urban guard"]]
 * Textile panel
 
