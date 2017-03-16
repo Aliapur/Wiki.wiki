@@ -10,3 +10,5 @@ Molded [[rubber powder|Rubber powder & granulates]].
 ### Manufacturers
 * [Schuyler Companies](http://www.schuylerco.com) (US)
 
+[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/schuyler_marine_fenders-10.jpg]]
+
