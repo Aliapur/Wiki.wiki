@@ -9,6 +9,6 @@ Molded [[rubber powder|Rubber powder & granulates]]
 * Resistance to impacts
 
 ### Feasability
-* [[Molded products|Moulded objects]] are already manufactured; they can be either re-vulcanized (wheels, splice bar vibration absorption) or compressed using binding agents such as polyurethane resins (gutter filter).
+* [[Molded products|Moulded objects]] are already manufactured; they can be either re-vulcanized (wheels) or compressed using binding agents such as polyurethane resins ([[rail filler block system|Rail filler block systems]], [[gutter filter|gutter filter]]).
 
 *
