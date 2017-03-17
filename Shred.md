@@ -18,9 +18,9 @@ Primary shredding consists of tearing or fragmenting operations on end-of-life t
 
 | **Property**                  | **Passenger car ELT** | **Truck ELT** | **Source**                                                                                                                                                                                                                           |
 |-------------------------------|-----------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Net calorific value (MJ.kg<sup>-1</sup>) | 30.2                  | 26.4          | [(Aliapur, 2009)] (https://www.aliapur.fr/pdf/4\_used\_tyres\_as\_an\_alternative\_source\_of\_fuel\_july\_09\_-\_reference\_doc.pdf)                                              |
+| Net calorific value (MJ.kg<sup>-1</sup>) | 30.2                  | 26.4          | [(Aliapur, 2009)](https://www.aliapur.fr/pdf/Combustible%20alternatif%20-%20document%20de%20reference_0.pdf)                                              |
 |                               | 28.4                  | 28.5          | [(Aliapur, 2015)](https://www.aliapur.fr/pdf/utilisation\_des\_pneus\_usages\_comme\_combustibles\_alternatifs\_valeurs\_de\_references\_categories\_abc\_et\_d\_2015.pdf) |
-| Biomass fraction (%w)         | 18.3                  | 29.1          | [(Aliapur, 2009)] (https://www.aliapur.fr/pdf/4\_used\_tyres\_as\_an\_alternative\_source\_of\_fuel\_july\_09\_-\_reference\_doc.pdf)                                              |
+| Biomass fraction (%w)         | 18.3                  | 29.1          | [(Aliapur, 2009)](https://www.aliapur.fr/pdf/Combustible%20alternatif%20-%20document%20de%20reference_0.pdf)                                              |
 |                               | 18.9                  | 28.0          | [(Aliapur, 2015)](https://www.aliapur.fr/pdf/utilisation\_des\_pneus\_usages\_comme\_combustibles\_alternatifs\_valeurs\_de\_references\_categories\_abc\_et\_d\_2015.pdf) |
 
 ## Chemical composition
