@@ -12,7 +12,7 @@ Nine different recovery methods were studied in the context of this research:
 
 * Two recovery methods in public works fields: retention basins and seepage basins
 * Two recovery methods in the energy sector: [[cement works|Cement works]] and [[urban heating|Urban heating]]
-* Five material recovery methods: steelworks, [[foundries|Foundries]], [[moulded objects|Moulded objects]], synthetic floors and [[equestrian floors|Equestrian floors]]
+* Five material recovery methods: [[steelworks|steelworks]], [[foundries|Foundries]], [[moulded objects|Moulded objects]], [[synthetic turfs|synthetic turf]] and [[equestrian floors|Equestrian floors]]
 
 Some of these recovery methods are destructive methods (cement works, foundries, steelworks, urban heating) and others are non-destructive (retention basins, seepage basins, moulded objects, synthetic floors and equestrian floors).
 
