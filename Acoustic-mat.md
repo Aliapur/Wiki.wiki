@@ -4,7 +4,7 @@ The purpose is to use the sound dampening properties of [[rubber powder or granu
 ### Manufacturing
 Several technologies can be used to produce acoustic mats from rubber powder or granulates:
 * Deposition on a sheet using a binder ([video](https://youtu.be/2NLtj8aY8UE?t=140), Isolgomma)
-* Compression in mould with a binder, usually polyurethane
+* [[Compression|Shaping : compression]] in a mould with a binder, usually polyurethane
 * Revulcanisation in a mould
 
 ### Existing products and their properties
