@@ -11,5 +11,5 @@ Molded or casted [[rubber powder|Rubber powder & granulates]] with a binder and 
 * Flexibility to different needs
 
 ### Feasability
-* The material already exists, with different densities and porosities ([[gutter filter|gutter filter]], [[athletics tracks|Athletics tracks]],[[playgrounds|Playgrounds]]).
+* The material already exists, with different densities and porosities ([[acoustic mat|acoustic mat]], [[gutter filter|gutter filter]], [[athletics tracks|Athletics tracks]], [[playgrounds|Playgrounds]]).
 * It just has to be adapted to fit each situation.
