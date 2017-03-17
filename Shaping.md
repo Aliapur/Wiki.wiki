@@ -2,5 +2,6 @@ Different techniques are used to transform the material derived from end-of-life
 
 ### [[Powder & Granulates|Rubber Powder & Granulates]]
 * [[Compression|Shaping : compression]]
-* [[Compression|Shaping : compression]]
-* [[Compression|Shaping : compression]]
+* [[Revulcanisation|Shaping : Revulcanisation]]
+* [[Plastic compounding|Shaping : Plastic compounding]]
+* [[Colouring|Shaping : colouring]]
