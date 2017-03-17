@@ -8,4 +8,4 @@ Molded [[rubber powder|Rubber powder & granulates]] with a binder and additives.
 * Adherence, even in the presence of ice
 
 ### Feasability
-* The material already exists, with different densities and porosities ([[gutter filter|gutter filter]], [[athletics tracks|Athletics tracks]],[[playgrounds|Playgrounds]]).
+* The material already exists, with different densities and porosities ([[acoustic mat|acoustic mat]], [[gutter filter|gutter filter]], [[athletics tracks|Athletics tracks]], [[playgrounds|Playgrounds]]).
