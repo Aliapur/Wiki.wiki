@@ -1,0 +1,18 @@
+### End-of-life tire derived product
+[[Rubber powder or granulates|Rubber powder & granulates]]
+
+### Description
+Rubber particules are linked using a binder, usually polyurethane, and compressed in a mould with the desired shape.
+The applied pressure can vary, leading to different porosities and densities, depending on the final application.
+Here are some examples:
+* [Production of rubber tiles](https://www.youtube.com/watch?v=wRr33QMikGs)
+
+### Existing products using this technology
+
+* [[Acoustic mat|Acoustic mat]]
+* [[Fenders|Fenders]]
+* [[Gutter filter|Gutter filter]]
+* [[Moulded objects|Moulded objects]]
+* [[Playgrounds|Playgrounds]]
+* [[Rail filler block systems|Rail filler block systems]]
+* [[Synthetic turf|Synthetic turf]]
