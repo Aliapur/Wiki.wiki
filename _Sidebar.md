@@ -4,8 +4,9 @@
 * [[Textile fibres|Textile fibres]]
 * [[Metallic wires|Metallic Wire]]
 
-### [[Applications|End of life Tyre Applications]]
+### [[Existing applications|End of life Tyre Applications]]
 
 ### [[Let's Make|Let's Make]]
+* [[Shaping the material|Shaping]]
 * [[Suggestion box|Suggestion box]]
  
