@@ -1,23 +1,32 @@
 # Material recycling
 
-* [[3D printing|3D printing]]
-* [[Acoustic mat|Acoustic mat]]
+**Public works**
 * [[Acoustic screens|Acoustic screens]]
 * [[Asphalt rubber|Asphalt rubber]]
-* [[Athletics tracks - sports facilities|Athletics tracks]]
-* [[Car parts|Car parts]]
 * [[Concrete|Concrete]]
-* [[Equestrian floors|Equestrian floors]]
-* [[Fenders|Fenders]]
-* [[Foundries|Foundries]]
-* [[Gutter filter|Gutter filter]]
-* [[Moulded objects|Moulded objects]]
-* [[Playgrounds|Playgrounds]]
 * [[Quarries|Quarries]]
 * [[Rail filler block systems|Rail filler block systems]]
 * [[Retaining walls|Retaining walls]]
+
+**Building**
+* [[Acoustic mat|Acoustic mat]]
+* [[Gutter filter|Gutter filter]]
+
+**Industry**
+* [[Foundries|Foundries]]
 * [[Steelworks|Steelworks]]
+
+**Leasure**
+* [[Athletics tracks - sports facilities|Athletics tracks]]
+* [[Equestrian floors|Equestrian floors]]
+* [[Playgrounds|Playgrounds]]
 * [[Synthetic turf|Synthetic turf]]
+
+**Miscellaneous**
+* [[3D printing|3D printing]]
+* [[Car parts|Car parts]]
+* [[Fenders|Fenders]]
+* [[Moulded objects|Moulded objects]]
 
 # Energy recovery
 
