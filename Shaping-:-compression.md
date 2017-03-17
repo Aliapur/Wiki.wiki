@@ -6,6 +6,9 @@ Rubber particules are linked using a binder, usually polyurethane, and compresse
 The applied pressure can vary, leading to different porosities and densities, depending on the final application.
 Here are some examples:
 * [Production of rubber tiles](https://www.youtube.com/watch?v=wRr33QMikGs)
+* Production of [[gutter filters|Gutter filter]]
+
+<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250">
 
 ### Existing products using this technology
 
