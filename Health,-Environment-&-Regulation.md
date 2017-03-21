@@ -1,5 +1,5 @@
 ## Health
-Numerous scientific studies were conducted on the potential impact of [[rubber granulates|Rubber powder & granulates]] on human health. Most of the studies were focused on the use in [[synthetic turfs|synthetic turf]], given that it is the main existing application where people are directly exposed to recycled rubber, on a regular basis. For the time being, they show that rubber granulates have **no significant impact on human health**.
+Numerous scientific studies were conducted on the potential impact end-of-life tyres products on human health. Most of the studies were focused on the use of [[rubber granulates|Rubber powder & granulates]] in [[synthetic turfs|synthetic turf]], given that it is the main existing application where people are directly exposed to recycled rubber, on a regular basis. For the time being, they overall show that rubber granulates have **no significant impact on human health**.
 
 Some recent governemental studies confirmed these conclusions:
 * In February 2017, the European Chemical Agency (ECHA) issued a report and [a press release](https://echa.europa.eu/-/recycled-rubber-infill-causes-a-very-low-level-of-concern): according to their litterature review, recycled rubber infill causes a very low level of concern.
