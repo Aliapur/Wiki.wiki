@@ -1,8 +1,7 @@
 ## Health
 
-Numerous scientific studies were conducted on the potential impact of [[rubber granulates|Rubber powder & granulates]] on human health. For the time being, they show that rubber granulates have **no significant impact on human health**. Most of the studies were focused on the use in [[synthetic turfs|synthetic turf]], given that it is the main existing application where people are directly exposed to recycled rubber, on a regular basis.
+Numerous scientific studies were conducted on the potential impact of [[rubber granulates|Rubber powder & granulates]] on human health. Most of the studies were focused on the use in [[synthetic turfs|synthetic turf]], given that it is the main existing application where people are directly exposed to recycled rubber, on a regular basis. For the time being, they show that rubber granulates have **no significant impact on human health**.
 
-### Synthetic turfs
 Here are some recent governemental studies:
 * In February 2017, the European Chemical Agency (ECHA) issued a report and [a press release](https://echa.europa.eu/-/recycled-rubber-infill-causes-a-very-low-level-of-concern): according to their litterature review, recycled rubber infill causes a very low level of concern.
 * In February 2017, RIVM (Netherlands National Institute for Public Health and the Environment) also published [a report](http://www.rivm.nl/en/Documents_and_publications/Scientific/Reports/2017/February/Evaluation_of_health_risks_of_playing_sports_on_synthetic_turf_pitches_with_rubber_granulate) giving similar conclusions (no increasing risks of leukemia).
@@ -18,7 +17,7 @@ The environnemental impact of rubber in synthetic turfs has also been analysed.
 * [Federal Research on Recycled Tire Crumb Used on Playing Fields (EPA, USA)](https://www.epa.gov/chemical-research/federal-research-recycled-tire-crumb-used-playing-fields)
 
 **2017**
-* [An evaluation of the possible health riskis of recycled rubber granules used as infill material in synthetic turf (ECHA, EU, 2017)](https://echa.europa.eu/-/recycled-rubber-infill-causes-a-very-low-level-of-concern)
+* [An evaluation of the possible health risks of recycled rubber granules used as infill material in synthetic turf (ECHA, EU, 2017)](https://echa.europa.eu/-/recycled-rubber-infill-causes-a-very-low-level-of-concern)
 * [Evaluation of health risks of playing sports on synthetic turf pitches with rubber granulate(RIVM, Netherlands, 2017)](http://www.rivm.nl/en/Documents_and_publications/Scientific/Reports/2017/February/Evaluation_of_health_risks_of_playing_sports_on_synthetic_turf_pitches_with_rubber_granulate)
 * [Investigation of Reported Cancer among Soccer Players in Washington State (Washington State Department of Health, USA, 2017)](http://www.doh.wa.gov/Portals/1/Documents/Pubs/210-091.pdf)
 
