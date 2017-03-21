@@ -7,9 +7,17 @@ Some recent governemental studies confirmed these conclusions:
 * In January 2017, the Washington State Department of Health released [a report](http://www.doh.wa.gov/Portals/1/Documents/Pubs/210-091.pdf) about cancer among soccer players in Washington State. It did not show increased rates of cancer among players on synthetic turfs.
 
 ## Environment
-The environmental impact of rubber in synthetic turfs has also been analysed.
+The environmental impact of rubber in synthetic turfs has also been analysed. One of the study was conducted in France: [Environmental evaluation](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf) (Aliapur/Ademe/Fieldturf Tarkett, 2007). The concentrations of the elements in the percolates that the rain drains through the articifial turf were below the regulatry limit:
 
-* [Environmental evaluation](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf) (Aliapur/Ademe/Fieldturf Tarkett, 2007)
+> From an ecotoxological point of view, the nature of the percolates having passed through a 3<sup>rd</sup> generation
+artificial pitch are proven to be without impact on the environment, irrespective of the type
+of filling granulates. 
+
+The emission of Volatile Organic Compounds (VOCs) was also assessed:
+
+> In conclusion to its study, the INERIS stipulates that the health risks associated with the inhalation of
+VOC and aldehydes emitted by artificial surfaces on pitches in outdoor situations give no actual cause
+for concern as regards human health.
 
 ## Regulation
 
