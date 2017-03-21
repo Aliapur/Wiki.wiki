@@ -1,5 +1,4 @@
 ## Health
-
 Numerous scientific studies were conducted on the potential impact of [[rubber granulates|Rubber powder & granulates]] on human health. Most of the studies were focused on the use in [[synthetic turfs|synthetic turf]], given that it is the main existing application where people are directly exposed to recycled rubber, on a regular basis. For the time being, they show that rubber granulates have **no significant impact on human health**.
 
 Here are some recent governemental studies:
@@ -12,20 +11,43 @@ The environnemental impact of rubber in synthetic turfs has also been analysed.
 
 * [Environnemental evaluation](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf) (Aliapur/Ademe/Fieldturf Tarkett, 2007)
 
-## List of studies, reviews and research programs (by year)
-**on-going**
+## Regulation
+
+### European Union
+
+**PAHs**
+
+Polycyclic aromatic hydrocarbons (PAHs) are molecules that attract attention for their potential threat to human health. PAH-containing extender oils have been used legally in car tyres until 2009. But since January 1, 2010, an EU-wide threshold value for PAH-containing extender oils in car tyres has been in effect (REACH Regulation (EC) No.1907/2006).
+**This restriction bans the use of extender oils for producing car tyres or tyre parts if these contain more than 1 mg/kg of benzo[a]pyrene or if the overall contents of all PAHs listed is more than 10 mg/kg**. If the manufactured tyres and tyre treads exceed the specified limits, they may no longer be marketed since the beginning of 2010, which includes re-treaded tyres. This regulation ensures that **end-of-life tyres products coming from European tyres have a low PAH content**.
+
+## List of experimental studies, reviews and research programs (by year)
+**On-going**
 * [Federal Research on Recycled Tire Crumb Used on Playing Fields (EPA, USA)](https://www.epa.gov/chemical-research/federal-research-recycled-tire-crumb-used-playing-fields)
 
 **2017**
 * [An evaluation of the possible health risks of recycled rubber granules used as infill material in synthetic turf (ECHA, EU, 2017)](https://echa.europa.eu/-/recycled-rubber-infill-causes-a-very-low-level-of-concern)
-* [Evaluation of health risks of playing sports on synthetic turf pitches with rubber granulate(RIVM, Netherlands, 2017)](http://www.rivm.nl/en/Documents_and_publications/Scientific/Reports/2017/February/Evaluation_of_health_risks_of_playing_sports_on_synthetic_turf_pitches_with_rubber_granulate)
+* [Evaluation of health risks of playing sports on synthetic turf pitches with rubber granulate (RIVM, Netherlands, 2017)](http://www.rivm.nl/en/Documents_and_publications/Scientific/Reports/2017/February/Evaluation_of_health_risks_of_playing_sports_on_synthetic_turf_pitches_with_rubber_granulate)
 * [Investigation of Reported Cancer among Soccer Players in Washington State (Washington State Department of Health, USA, 2017)](http://www.doh.wa.gov/Portals/1/Documents/Pubs/210-091.pdf)
 
+**2015**
+* [Crumb Rubber Review (Alexandria Health Department, USA, 2015)](https://www.alexandriava.gov/uploadedFiles/recreation/info/AlexandriaHealthDepartmentCrumbRubberReview16Sep2015PRC.pdf)
+* [Mutagenic Potential of Artificial Athletic Field Crumb Rubber at increased temperature (_The Ohio Journal of Science_, 2015)](https://library.osu.edu/ojs/index.php/OJS/article/view/4857)
+* [Leaching of DOC, DN, and inorganic constituents from scrap tires (Selbes et al., _Chemosphere_, 2015)](http://dx.doi.org/10.1016/j.chemosphere.2015.01.042)
+
 **2014**
-* [Environmental and Health Impacts of Artificial Turf: A Review (Environ. Sci. Technol., 2014)](http://pubs.acs.org/doi/abs/10.1021/es4044193)
+* [Environmental and Health Impacts of Artificial Turf: A Review (_Environ. Sci. Technol._, 2014)](http://dx.doi.org/10.1021/es4044193)
+* [Investigation of PAH and other hazardous contaminant occurrence in recycled tyre rubber surfaces. Case-study: restaurant playground in an indoor shopping centre (_International Journal of Environmental Analytical Chemistry_, 2014)](http://dx.doi.org/10.1080/03067319.2014.930847)
+* [Release of Polycyclic Aromatic Hydrocarbons and Heavy Metals from Rubber Crumb in Synthetic Turf Fields: Preliminary Hazard Assessment for Athletes (Marsili et al., _Journal of Environmental & Analytical Toxicology_, 2015)](http://dx.doi.org/10.4172/2161-0525.1000265)
 
 **2013**
 * [Review of the Human Health & Ecological Safety of Exposure to Recycled Tire Rubber found at Playgrounds and Synthetic Turf Fields (RMA, USA, 2013)](https://rma.org/sites/default/files/literature_review_0813.pdf)
+* [Artificial Turf Football Fields: Environmental and Mutagenicity Assessment (Schilirò et al., _Environmental Contamination and Toxicology_, 2013)](http://dx.doi.org/10.1007/s00244-012-9792-1)
+* [New approach to the ecotoxicological risk assessment of artificial outdoor sporting grounds (Krüger et al., _Environmental Pollution, 2013)](http://dx.doi.org/10.1016/j.envpol.2012.12.024)
+* [Hazardous organic chemicals in rubber recycled tire playgrounds and pavers (Llompart et al., _Chemosphere_, 2013)](http://dx.doi.org/10.1016/j.chemosphere.2012.07.053)
+* [Environmental–sanitary risk analysis procedure applied to artificial turf sports fields (Ruffino et al., _Environmental Science and Pollution Research_, 2013)](http://dx.doi.org/10.1007/s11356-012-1390-2)
+
+**2012**
+* [Automobile Tires—A Potential Source of Highly Carcinogenic Dibenzopyrenes to the Environment (Sadiktsis et al., _Environ. Sci. Technol._, 2012)](http://dx.doi.org/10.1021/es204257d)
 
 **2010**
 * [Safety Study of Artificial Turf Containing Crumb Rubber Infill Made from Recycled Tires: Measurements of Chemicals and particulates in the Air, Bacteria in the Turf, and Skin Abrasions Caused by Contact with the Surface (CalRecycle, USA, 2010)](http://www.calrecycle.ca.gov/publications/Documents/Tires/2010009.pdf)
