@@ -7,7 +7,7 @@ Some recent governemental studies confirmed these conclusions:
 * In January 2017, the Washington State Department of Health released [a report](http://www.doh.wa.gov/Portals/1/Documents/Pubs/210-091.pdf) about cancer among soccer players in Washington State. It did not show increased rates of cancer among players on synthetic turfs.
 
 ## Environment
-The environmental impact of rubber in synthetic turfs has also been analysed in several studies. One of the study was conducted in France: [Environmental evaluation](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf).
+The environmental impact of rubber in synthetic turfs has also been analysed in several studies. One of the study was conducted in France: [Environmental evaluation (Aliapur/Ademe/Tarkett, 2007)](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf).
 
 **Leaching**
 
@@ -93,6 +93,7 @@ Polycyclic aromatic hydrocarbons (PAHs) are molecules that attract attention for
 * [Chemicals and Particulates in the Air Above the New Generation of Artificial Turf Playing Fields, and Artificial Turf as a Risk Factor for Infection by Methicillin-Resistant Staphylococcus Aureus (MRSA) (OEHHA, USA, 2007)](http://www.fieldturf.com/media/BAhbBlsHOgZmSSJeMjAxMi8wOC8wMS8yMi8yNy8xNC83MTIvQ0FfT0VISEFfbGl0cmV2aWV3X3JlX2Fpcl9xdWFsaXR5X2FuZF9zdGFwaF9GVUxMX1JQVF8xMF8xOV8wOS5wZGYGOgZFVA/CA_OEHHA_litreview_re_air_quality_and_staph_FULL_RPT_10-19-09.pdf)
 * [Examination of Crumb Rubber Produced from Recycled Tires (CAES, USA, 2007)](http://www.ct.gov/caes/lib/caes/documents/publications/fact_sheets/examinationofcrumbrubberac005.pdf)
 * [Nitrosamines released from rubber crumb (RIVM, Netherlands, 2007)](http://sfrecpark.org/wp-content/uploads/TurfNitrosamines.pdf)
+* [Environmental and health evaluation of the use of elastomer granulates (virgin and from used tyres) as filling in third-generation artificial turf (Aliapur/Ademe/Tarkett, France, 2007)](https://www.aliapur.fr/pdf/1_environmental_evaluation.pdf)
 
 **2006**
 * [Measurement of air pollution in indoor artificial turf sports halls (Norwegian Pollution Control Authority, Norway, 2006)](http://www.isss-sportsurfacescience.org/downloads/documents/SI1HPZNZPS_NILUEngelsk.pdf)
