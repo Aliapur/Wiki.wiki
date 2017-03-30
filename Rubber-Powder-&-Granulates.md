@@ -26,7 +26,7 @@ Granulates have been used in several applications, alone or in combination with 
 * Urban furniture
 * Wheels
 * [[Concrete|Concrete]]
-* Acoustic screens
+* [[Acoustic screens|Acoustic screens]]
 * [[Filtration of waste water|Water filtration]]
 * [[Car parts|Car parts]]
 
