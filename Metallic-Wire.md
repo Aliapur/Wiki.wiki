@@ -7,4 +7,5 @@ Metallic wire is of real interest for recycling, essentially in the steel indust
 * Mainly steel
 * Between 2% and 20% of residual rubber
 
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/m%C3%A9tal.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Steelwire/Steelwire_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Steelwire/Steelwire_2.jpg" height="300">
