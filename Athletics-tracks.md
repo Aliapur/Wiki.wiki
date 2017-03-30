@@ -28,7 +28,7 @@ As the aim was to satisfy the expectations of users, the 3 following essential c
 
 ## ASM athletics track (2012)
 
-[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/Piste_Athl%C3%A9.jpg | height=200px]]
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Athletics%20tracks/Athletics_tracks.jpg" height="300">
 
 After a validation phase in a laboratory, this project was selected by the [ASM](http://www.asm-omnisports.com/) athletics club for its new athletics track at the Gauthière stadium in Clermont Ferrand.
 
