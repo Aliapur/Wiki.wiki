@@ -15,6 +15,6 @@ At the moment they are currently used in energy recovery, but studies are curren
 
 The quantity of residual rubber granulate in textiles fibres varies, depending on the production site and needs of the clients.
 
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/Textile.JPG" height="300">
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/Textiles%20005.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Textile/Textile_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Textile/Textile_2.jpg" height="300">
 
