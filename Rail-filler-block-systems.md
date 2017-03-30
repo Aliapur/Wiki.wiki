@@ -3,4 +3,3 @@ The rails used by tramways must be insulated from the base to prevent the propag
 ELT granulate can satisfy the complex specifications at a cost that is equal to, if not lower than, that of the fossil-based materials it replaces.
 
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/eclise.jpg" height="300">
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/%C3%89clisses.jpg" height="300">
