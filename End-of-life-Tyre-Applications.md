@@ -1,4 +1,6 @@
-# Material recycling
+Here is a list of applications that were developped using end-of-life tyres derived products. Some of them are used on an industrial scale, others are just prototypes. This list aims to show the versatility of potential applications:
+
+## Material recycling
 
 **Public works**
 * [[Acoustic screens|Acoustic screens]]
@@ -29,7 +31,7 @@
 * [[Fenders|Fenders]]
 * [[Moulded objects|Moulded objects]]
 
-# Energy recovery
+## Energy recovery
 
 * [[Cement works|Cement works]]
 * [[Urban heating|Urban heating]]
