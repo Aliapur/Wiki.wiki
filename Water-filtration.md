@@ -10,6 +10,6 @@ The potential use of [[rubber granulates|rubber powder & granulates]] has been e
 
 ## Shred
 
-The use of shred
+The use of shreds as a biofilter also show potential, according to a study of Finnish Tyre Recycling.
 
-**Reference**
+* [End of Life Tyre (ELT) Rubber Material as Biofilter Carrier (Finnish Tyre Recycling, 2014)](https://www.rengaskierratys.com/files/76/Tiivistelma_8_2015_ELT_rubber_material_as_biofilter_media_Final.pdf)
