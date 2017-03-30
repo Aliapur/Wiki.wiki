@@ -16,19 +16,19 @@ The only difference between powder and granulates is the granulometry, and here 
 # Applications
 Granulates have been used in several applications, alone or in combination with other materials:
 * Anti-vibration
-* Equestrian floors
-* Shock-absorbing mats
-* Rail filler block system
-* Sports surfaces
-* Synthetic turf
-* Urban playground
-* Moulded objects
+* [[Equestrian floors|Equestrian floors]]
+* [[Shock-absorbing mats|Acoustic mat]]
+* [[Rail filler block system|Rail filler block systems]]
+* [[Sports surfaces|Athletics tracks - sports facilities]]
+* [[Synthetic turf|Synthetic turf]]
+* [[Urban playground|Playgrounds]]
+* [[Moulded objects|]]
 * Urban furniture
 * Wheels
-* Concrete
+* [[Concrete|Concrete]]
 * Acoustic screens
 * Filtration of waste water
-* Car parts
+* [[Car parts|Car parts]]
 
 # Properties
 ## Physical properties
