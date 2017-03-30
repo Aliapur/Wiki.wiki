@@ -31,6 +31,9 @@ Granulates have been used in several applications, alone or in combination with 
 * [[Car parts|Car parts]]
 
 # Properties
+
+Rubber granulates have quite different properties from plastics or virgin rubber for example. This is due to the way tyres are made. More information about the origin and the resulting properties on [[this specific article|Rubber from tyre : specificities]].
+
 ## Physical properties
 
 | **Property**                   | **Value**          | **Source**                                                                        |
