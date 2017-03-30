@@ -5,11 +5,13 @@ The only difference between powder and granulates is the granulometry, and here 
 
 **Granulates:**
 
-[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/Granulats.jpg|heihgt=150px]]
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Granulate_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Granulate_2.jpg" height="300">
 
 **Powder:**
 
-[[https://github.com/RatZillaS/Aliapur/blob/master/pictures/poudrette%20.jpg|heihgt=150px]]
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Powder_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Powder_2.jpg" height="300">
 
 # Applications
 Granulates have been used in several applications, alone or in combination with other materials:
