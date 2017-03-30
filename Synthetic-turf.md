@@ -1,4 +1,4 @@
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/synthetic%20turf.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Synthetic%20turf/synthetic_turf_1.jpg" height="300">
 
 Synthetic turf is composed of a mat of **synthetic grass** into which has generally been added a ballast bed of **sand** covered with a layer of **[[loose granulate|Rubber Powder & Granulates]]**.
 
