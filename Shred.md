@@ -2,6 +2,12 @@ The term "shred" designates sheared pieces of end-of-life tyres. The shred is co
 
 Primary shredding consists of tearing or fragmenting operations on end-of-life tyres. The average overall composition of shred is similar to that of whole tyres.
 
+**Shredding**
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Shred/Shred_3.jpg" height="300">
+
+**Typical examples of shreds**
+
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Shred/Shred_1.JPG" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Shred/Shred_2.JPG" height="300">
 
