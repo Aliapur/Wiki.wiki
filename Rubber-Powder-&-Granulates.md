@@ -19,7 +19,7 @@ Granulates have been used in several applications, alone or in combination with 
 * [[Equestrian floors|Equestrian floors]]
 * [[Shock-absorbing mats|Acoustic mat]]
 * [[Rail filler block system|Rail filler block systems]]
-* [[Sports surfaces|Athletics tracks - sports facilities]]
+* [[Sports surfaces|Athletics tracks]]
 * [[Synthetic turf|Synthetic turf]]
 * [[Urban playground|Playgrounds]]
 * [[Moulded objects|]]
