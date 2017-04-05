@@ -11,6 +11,7 @@
 
 ### [[Let's Make|Let's Make]]
 * [[Shaping the material|Shaping]]
+* [[Starter Kit|Starter Kit]]
 * [[Suggestion box|Suggestion box]]
 
 ### [[Health, Environment & Regulation|Health, Environment & Regulation]]
