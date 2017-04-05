@@ -1,3 +1,17 @@
 ### This wiki is dedicated to the Aliapur's community focus on Open Recovery of end-of-life tyres
 
 [Aliapur](https://www.aliapur.fr) is the leader company in the field of recovering end-of-life tyres in France. It is a Public Limited Company whose founding members are Bridgestone, Continental, Dunlop Goodyear, Kléber, Michelin and Pirelli.
+
+The objectives of this platform are:
+1. To be a state of the art for the recycling of used tyres
+2. To inspire new products and uses that would give used tyres a second life
+
+### You are a maker?
+
+You can find out more about:
+* [[The raw materials at your disposal|Used tyre recovery]]
+* [[How to shape these materials|Shaping]]
+* [[Applications that were already developped|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
+
+If you are eager to manipulate the materials, Aliapur is developping a **[[starter kit|starter kit]]** that will soon be available. Stay tuned!
