@@ -4,7 +4,7 @@
 Re-use is the driving force behind all recycling actions. It corresponds to extending the lifespan of a product in order to avoid its transformation into waste. The product is re-used as is or after repairs that allow it to be used safely. **16.6%** of tyres collected in 2015 by the Aliapur sector were destined for re-use.
 
 ### Material recycling
-Material recycling is processing and transforming end-of-life tyres, making possible new use in another form, for example as shred, granulate or powder. For small quantities, it may also refer to whole tyres, used in particular in certain applications in Public Works. More than **39.9%** of tyres collected in 2015 by the Aliapur sector were destined for material recycling.
+Material recycling is processing and transforming end-of-life tyres, making possible new use in another form, for example as shred, granulate or powder. For small quantities, it may also refer to [[whole tyres|whole tyres]], used in particular in certain applications in Public Works. More than **39.9%** of tyres collected in 2015 by the Aliapur sector were destined for material recycling.
 
 5 kind of products:
 
