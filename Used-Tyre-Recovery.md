@@ -1,4 +1,4 @@
-## 3 Mains Recovery methods
+## 3 Main Recovery methods
 
 ### Re-use or retreading
 Re-use is the driving force behind all recycling actions. It corresponds to extending the lifespan of a product in order to avoid its transformation into waste. The product is re-used as is or after repairs that allow it to be used safely. **16.6%** of tyres collected in 2015 by the Aliapur sector were destined for re-use.
