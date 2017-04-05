@@ -1,6 +1,6 @@
 ### [[Home|Home]]
 
-### [[End of life Tyre Recovery|End of life Tyre Recovery]]
+### [[Used Tyre Recovery|Used Tyre Recovery]]
 * [[Shred|Shred]]
 * [[Powder & granulates|Rubber powder & granulates]]
 * [[Textile fibres|Textile fibres]]
