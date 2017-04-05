@@ -9,7 +9,7 @@ The objectives of this platform are:
 ### You are a maker?
 
 You can find out more about:
-* [[The raw materials at your disposal|Used tyre recovery]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
 * [[How to shape these materials|Shaping]]
 * [[Applications that were already developped|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
