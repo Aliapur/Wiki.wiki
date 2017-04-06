@@ -10,7 +10,7 @@ The objectives of this platform are:
 
 You can find out more about:
 * [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
-* [[How to shape these materials|Shaping]]
+* [[How to shape these materials|Shaping & Transformation]]
 * [[Applications that were already developped|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
 
