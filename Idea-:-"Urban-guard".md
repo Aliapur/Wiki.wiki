@@ -13,3 +13,7 @@ Molded or casted [[rubber powder|Rubber powder & granulates]] with a binder and 
 ### Feasability
 * The material already exists, with different densities and porosities ([[acoustic mat|acoustic mat]], [[gutter filter|gutter filter]], [[athletics tracks|Athletics tracks]], [[playgrounds|Playgrounds]]).
 * It just has to be adapted to fit each situation.
+
+***
+
+**Back to the [[Suggestion box|suggestion box]]**
