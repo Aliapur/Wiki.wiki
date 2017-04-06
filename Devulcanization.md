@@ -17,3 +17,7 @@ An appropriate bacteria secretes an enzyme to utilize the elemental or organic s
 
 **Literature**
 * [Identification of Tetrathionate Hydrolase from Thiobacillus Ferrooxidans: An Enzyme Responsible for Enzymatic Devulcanization of Waste Rubber Products (Azratul and Faridah, _Developments in Sustainable Chemical and Bioprocess Technology_, 2013)](https://link.springer.com/chapter/10.1007%2F978-1-4614-6208-8_24)
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
