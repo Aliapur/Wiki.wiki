@@ -10,7 +10,7 @@
 ### [[Existing applications|End of life Tyre Applications]]
 
 ### [[Let's Make|Let's Make]]
-* [[Shaping the material|Shaping]]
+* [[Shaping the material|Shaping & Transformation]]
 * [[Starter Kit|Starter Kit]]
 * [[Suggestion box|Suggestion box]]
 
