@@ -13,3 +13,7 @@ Due to the presence of carbon black in the rubber of tires (25-30%), rubber gran
 * [[Moulded objects|Moulded objects]]
 * [[Playgrounds|Playgrounds]]
 * [[Synthetic turf|Synthetic turf]]
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
