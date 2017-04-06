@@ -16,3 +16,7 @@ Different technologies are currently used, and they operate either at ambient te
 | Germany |  | [PVP Triptis](http://www.pvp-gummi.de/)<br/>[Genan](http://www.genan.eu/) |
 | Austria | [KIAS Recycling](http://www.kias-recycling.at/) |  |
 | Denmark |  | [Genan](http://www.genan.eu/) |
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
