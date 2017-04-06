@@ -11,4 +11,6 @@ Molded [[rubber powder|Rubber powder & granulates]]
 ### Feasability
 * [[Molded products|Moulded objects]] are already manufactured; they can be either re-vulcanized (wheels) or compressed using binding agents such as polyurethane resins ([[acoustic mat|acoustic mat]], [[rail filler block system|Rail filler block systems]], [[gutter filter|gutter filter]]).
 
-*
+***
+
+**Back to the [[Suggestion box|suggestion box]]**
