@@ -11,3 +11,7 @@ Here are some examples:
 * [[Acoustic mat|Acoustic mat]]
 * [[Fenders|Fenders]]
 * [[Moulded objects|Moulded objects]]
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
