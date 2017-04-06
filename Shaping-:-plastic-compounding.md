@@ -7,3 +7,7 @@ Rubber powder is mixed with other plastics, as a flexible component. It is then 
 ### Existing products using this technology
 
 * [[Car parts|Car parts]]
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
