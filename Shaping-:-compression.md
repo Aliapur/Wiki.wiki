@@ -19,3 +19,7 @@ Here are some examples:
 * [[Playgrounds|Playgrounds]]
 * [[Rail filler block systems|Rail filler block systems]]
 * [[Synthetic turf|Synthetic turf]]
+
+***
+
+**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
