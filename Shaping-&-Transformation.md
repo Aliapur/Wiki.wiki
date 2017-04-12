@@ -1,3 +1,8 @@
+### [[Whole tyres|Whole tyres]]
+
+*   [[Shredding|Shredding]]<br>
+Process to cut a whole tyre into raw pieces, named [[shreds|Shred]]
+
 ### [[Shred|Shred]]
 
 * [[Granulation|Granulation]]<br>
