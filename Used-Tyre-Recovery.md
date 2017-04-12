@@ -1,3 +1,5 @@
+Used tyres that are collected ([[more information on the different systems in Europe|Management of used tyres in Europe]]) can be recovered in three different ways.
+
 ## 3 Main Recovery methods
 
 ### Re-use or retreading
