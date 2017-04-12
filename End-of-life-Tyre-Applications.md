@@ -28,6 +28,7 @@ Here is a list of applications that were developped using end-of-life tyres deri
 **Miscellaneous**
 * [[3D printing|3D printing]]
 * [[Car parts|Car parts]]
+* [[DIY objects made from whole tyres|DIY objects made from whole tyres]]
 * [[Fenders|Fenders]]
 * [[Moulded objects|Moulded objects]]
 
