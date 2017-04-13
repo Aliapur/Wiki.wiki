@@ -1,6 +1,13 @@
-Used tyres that are collected ([[more information on the different systems in Europe|Management of used tyres in Europe]]) can be recovered in three different ways.
+## Organization of the recovery
+Used tyres can be collected using different systems. In France, it is a producer responsibility: the manufacturers and importers of new tyres take responsibility for collecting, recovering and recycling them.  They have thus created dedicated eco-organisations like Aliapur, which collect an eco-contribution for each new tyre.
 
-## 3 Main Recovery methods
+Learn more about the recovery is organized by Aliapur:
+* [[The life of a tyre in France|Aliapur: the life of used tyres]]
+* Name and location of collectors and transformation plants
+
+The system is not the same in every country, for example [[in Europe different systems|Management of used tyres in Europe]] coexist.
+
+## Three different ways to recycle used tyres
 
 ### Re-use or retreading
 Re-use is the driving force behind all recycling actions. It corresponds to extending the lifespan of a product in order to avoid its transformation into waste. The product is re-used as is or after repairs that allow it to be used safely. **16.6%** of tyres collected in 2015 by the Aliapur sector were destined for re-use.
