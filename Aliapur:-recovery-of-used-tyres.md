@@ -1,0 +1,1 @@
+[[https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_system.jpg]]
