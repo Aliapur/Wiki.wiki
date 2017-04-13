@@ -1,4 +1,4 @@
-Whole end-of-life tyres have many applications in road infrastructures. Retaining walls are just one of the applications that have been developed since the 1980s.
+[[Whole end-of-life tyres|Whole tyres]] have many applications in road infrastructures. Retaining walls are just one of the applications that have been developed since the 1980s.
 
 # Examples
 
