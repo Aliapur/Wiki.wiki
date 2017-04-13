@@ -7,9 +7,9 @@ Currently, the use of whole tyres in public works are a marginal output for used
 
 **Possible applications**
 
-* Retaining walls
+* [[Retaining walls|Retaining walls]]
 * Shock absorbing walls
-* Quarries
+* [[Quarries|Quarries]]
 
 
 ### Energy recovery
@@ -20,7 +20,7 @@ Some [[cements works|cement works]] can use direcly whole tires as a replacement
 The historical presence of abandonned tyre stockpiles of end-of-life tyres have inspired a lot of different applications. For the moment, they remain artisanal but they are inspiring. The main obstacle to industrialization would be the diversity of sizes (radius and width) that occurs in tyres.
 
 * Earthship (individual house walls)
-* Objects (swing seat...)
+* [[Objects|DIY objects made from whole tyres]] (swing seat...)
 
 ### Aliapur management
 Since 2010, Aliapur has chosen to limit its supply of whole tyres to the public works sector to two types of use:
