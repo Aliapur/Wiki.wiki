@@ -1,4 +1,4 @@
-Another story about mosquitoes and tyres? Absolutely! Except that this time, the rubber granulate is used as a raw material in the manufacture of an original and innovative device: a gutter filter that allows water to flow normally, but prevents mosquitoes from reaching stagnant water and thus developing breeding areas. The device is called Aglostic and is made in New Caledonia, with Aliapur’s support.
+Another story about mosquitoes and tyres? Absolutely! Except that this time, the [[rubber granulate|rubber powder & granulates]] is used as a raw material in the manufacture of an original and innovative device: a gutter filter that allows water to flow normally, but prevents mosquitoes from reaching stagnant water and thus developing breeding areas. The device is called Aglostic and is made in New Caledonia, with Aliapur’s support.
 
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="300">
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="300">
