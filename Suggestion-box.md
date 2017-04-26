@@ -16,4 +16,5 @@ If a product in this list already exists, feel free to modify the corresponding 
 
 **Pet care**
 * [["Recycat"|Idea: "Recycat"]]: reusable pet litter
+* [[Cat scratching post|Idea: Cat scratching post]]: a resistant material for cats to scratch on
 
