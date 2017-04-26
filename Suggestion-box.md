@@ -11,10 +11,12 @@ If a product in this list already exists, feel free to modify the corresponding 
 * [["Urban guard"|Idea : "Urban guard"]]: Protection of urban furniture
 * [["Solar pneus"|Idea : "Solar pneus"]]: Shock absorbing seal for the protection of solar panels
 
-**Building**
-* [[Textile panels|Idea: Textile panels]]: panel made from agglomerated textile fibres
-
 **Pet care**
 * [["Recycat"|Idea: "Recycat"]]: reusable pet litter
 * [[Cat scratching post|Idea: Cat scratching post]]: a resistant material for cats to scratch on
 
+**Home**
+* [[Table mat|Idea: Table mat]]: rubber mat for heat protection
+
+**Building**
+* [[Textile panels|Idea: Textile panels]]: panel made from agglomerated textile fibres
