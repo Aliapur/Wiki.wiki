@@ -4,7 +4,7 @@ Use rubber granulates as a reusable medium for cat or other pets litter
 ### Product
 [[Rubber granulates|Rubber powder & granulates]], possibly [[coated with a colored enveloppe|Shaping : colouring]] for customer acceptance
 
-### Potential clients
+### Potential users
 * Private individuals
 * Kennels
 * Pet shops
