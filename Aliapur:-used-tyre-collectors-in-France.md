@@ -5,4 +5,7 @@ In order to select its service providers, Aliapur produces a call for candidates
 A call for tender is then made solely with the candidates retained, who must then submit their commercial bid. Markets are attributed for an area in which the collectors will be obliged to collect used tyres held at their disposition by distributors and repositories.
 
 ### Collectors working with Aliapur (2017-2020)
+
+[List of GPS coordinates](https://github.com/Aliapur/Wiki/blob/master/Data/Network/aliapur_collector_coordinates.csv)
+
 [[https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_collectorsmap.png]]
