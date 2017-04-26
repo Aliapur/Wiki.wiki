@@ -4,7 +4,7 @@ Use of rubber plate (or another format) as a scratching material for cats.
 ### Product
 Molded [[Rubber granulates|Rubber powder & granulates]], possibly [[colored|Shaping : colouring]] for customer acceptance
 
-### Potential clients
+### Potential users
 * Pet owners
 
 ### Interesting features
