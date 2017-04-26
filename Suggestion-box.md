@@ -7,8 +7,13 @@ If a product in this list already exists, feel free to modify the corresponding 
 
 ### List
 **Public works**
-* [[Rubber ways|Idea : "Rubber ways"]]: Non-slip rumble strip for guiding visually-impaired people
-* [[Urban guard|Idea : "Urban guard"]]: Protection of urban furniture
-* [[Solar pneus|Idea : "Solar pneus"]]: Shock absorbing seal for the protection of solar panels
+* [["Rubber ways"|Idea : "Rubber ways"]]: Non-slip rumble strip for guiding visually-impaired people
+* [["Urban guard"|Idea : "Urban guard"]]: Protection of urban furniture
+* [["Solar pneus"|Idea : "Solar pneus"]]: Shock absorbing seal for the protection of solar panels
 
+**Building**
+* [[Textile panels|Idea: Textile panels]]: panel made from agglomerated textile fibres
+
+**Pet care**
+* [["Recycat"|Idea: "Recycat"]]: reusable pet litter
 
