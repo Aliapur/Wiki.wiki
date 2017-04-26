@@ -1,5 +1,5 @@
 ### The principle
-Use of rubber plate (or another format) as a scratching material for cats.
+Use of rubber slab (or another format) as a scratching material for cats.
 
 ### Product
 Molded [[Rubber granulates|Rubber powder & granulates]], possibly [[colored|Shaping : colouring]] for customer acceptance
