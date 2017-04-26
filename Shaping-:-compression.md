@@ -4,8 +4,9 @@
 ### Description
 Rubber particules are linked using a binder, usually polyurethane, and compressed in a mould with the desired shape.
 The applied pressure can vary, leading to different porosities and densities, depending on the final application.
-Here are some examples:
-* Production of rubber tiles ([video](https://www.youtube.com/watch?v=wRr33QMikGs))
+
+### Examples
+* [[Production of rubber tiles|Case study: Production of rubber tiles]]
 * Production of antischock paving ([video](https://www.youtube.com/watch?v=BUx4tjF8n0k))
 * Production of [[gutter filters|Gutter filter]]:
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250">
