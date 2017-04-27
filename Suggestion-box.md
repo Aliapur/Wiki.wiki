@@ -5,7 +5,7 @@ In order to help the potential makers, try to be as precise as possible in your 
 
 If a product in this list already exists, feel free to modify the corresponding article, and move it in the existing applications category.
 
-### List
+### List by categories
 **Public works**
 * [["Rubber ways"|Idea : "Rubber ways"]]: Non-slip rumble strip for guiding visually-impaired people
 * [["Urban guard"|Idea : "Urban guard"]]: Protection of urban furniture
