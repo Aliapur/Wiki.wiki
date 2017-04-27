@@ -5,7 +5,7 @@ This is Beta version, so the input of the first users will be very valuable for 
 
 For the moment, the Beta version is limited to French fablabs only. If you are interested, please contact wiki@aliapur.fr and your demand will be assessed.
 
-### Get started with it!
+### [[Get started with it!|Starter kit: first steps]]
 
 ### Content of the Beta version
 * **[[Rubber powder & granulates|Rubber powder & granulates]]** with 3 different sizes: from 3 to 6 mm, from 1 to 3 mm and from 0 to 0.8 mm (1 kg each)
@@ -13,6 +13,6 @@ For the moment, the Beta version is limited to French fablabs only. If you are i
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_1_3_mm.JPG" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/powder_08_mm.JPG" height="300">
 
-* **A polyurethane binder** to create molded objects (1 kg can)
+* **A polyurethane binder** to create moulded objects (1 kg can)
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/stobielast_binder.jpg" height="300">
 
