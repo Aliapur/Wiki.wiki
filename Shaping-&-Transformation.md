@@ -21,3 +21,5 @@ Incorporation of rubber into a plastic matrix
 Breaking of the reticulated network to retrieve "virgin" rubber
 * [[Colouring|Shaping : colouring]]<br>
 Changing the appearance of the black tyre rubber
+
+### [[Get started with the Beta starter kit|Starter kit: first steps]]
