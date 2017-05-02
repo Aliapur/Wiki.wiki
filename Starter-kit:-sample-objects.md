@@ -1,0 +1,27 @@
+**Bottle**
+
+A plastic bottle is filled with a powder and binder mixture, and then the plastic is removed.
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_3.jpg" height="300">
+
+**Bicolor cylinder**
+
+A first layer of granulates and binder mixture is poured into a mould and then compressed. Then, a second layer with a different kind of granulates is placed on top of the first layer.
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_2.jpg" height="300">
+
+**Wheel**
+
+Another mould is put inside to obtain a wheel.
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/wheel_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/wheel_3.jpg" height="300">
+
+**Miscellaneous**
+
+Using moulds with different shapes.
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/heart_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/star_1.jpg" height="300">
