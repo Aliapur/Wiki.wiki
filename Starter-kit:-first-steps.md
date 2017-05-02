@@ -14,3 +14,5 @@
 * [[Create you first moulded object|Starter kit: first moulded object]]
 
 * If you are equipped with an hydraulic press, you can easily create compressed moulded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
+
+### [Example of what can be done|Starter kit: sample objects]]
