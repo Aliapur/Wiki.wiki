@@ -14,4 +14,5 @@ You can find out more about:
 * [[Applications that were already developped|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
 
+### Starter Kit
 If you are eager to manipulate the materials, Aliapur has developped a Beta version of its **[[Starter Kit|starter kit]]** that is now available (France only).
