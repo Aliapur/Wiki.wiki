@@ -1,4 +1,5 @@
-One of the main component of the elastomeric part of a tyre is natural rubber. Natural rubber is harvested mainly in the form of the latex from the rubber tree (_hevea brasiliensis)_. Tyre can thus be considered as partly derived from biomass, and the biomass content can be determined.
+One of the main component of the elastomeric part of a tyre is natural rubber. Natural rubber is harvested mainly in the form of the latex from the rubber tree (_hevea brasiliensis)_. Tyres also contains textile fibres and stearic acid, which
+are known sources of biomass. Tyres can thus be considered as partly derived from biomass, and their biomass content can be determined.
 
 **Quantification**
 
