@@ -3,7 +3,7 @@ Used tyres can be collected using different systems. In France, it is a producer
 
 Learn more about the recovery is organized by Aliapur:
 * [[The life of a tyre in France|Aliapur: the life of used tyres]]
-* Name and location of collectors and transformation plants
+* Name and location of [[collectors|Aliapur: used tyre collectors in France]] and [[transformation plants|Aliapur: transformation plants in France]]
 
 The system is not the same in every country, for example [[in Europe different systems|Management of used tyres in Europe]] coexist.
 
