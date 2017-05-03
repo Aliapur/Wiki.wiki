@@ -6,7 +6,7 @@
 
 **Disposal**
 
-* In the case of a disposal of the materials, please bring them to your local recycling center. Do not use your personnal bin.
+* In case of a disposal of the materials, please bring them to your local recycling center. Do not use your personal bin.
 * Especially, the polyurethane binder shall not be poured into a sink, for environmental reasons and also because it solidifies in the presence of water.
 
 ### Tutorials
