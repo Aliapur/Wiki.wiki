@@ -3,7 +3,7 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 
 This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ?
 
-For the moment, the Beta version is limited to French fablabs only. If you are interested, please contact wiki@aliapur.fr and your demand will be assessed.
+For the moment, the Beta version is limited to French collaborative spaces only (fablab, hackerspace...) . If you are interested, please contact wiki@aliapur.fr and your demand will be assessed.
 
 ### [[Get started with it!|Starter kit: first steps]]
 
