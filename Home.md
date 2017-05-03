@@ -16,3 +16,7 @@ You can find out more about:
 
 ### Starter Kit
 If you are eager to manipulate the materials, Aliapur has developped a Beta version of its **[[Starter Kit|starter kit]]** that is now available (France only).
+
+**2 minutes to discover the creation of a moulded object**
+
+[<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_yt_miniature.jpg" height="300">](https://youtu.be/61sySciHgds)
