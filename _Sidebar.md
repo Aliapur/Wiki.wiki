@@ -13,6 +13,7 @@
 * [[Shaping the material|Shaping & Transformation]]
 * [[Starter Kit|Starter Kit]]
 * [[Suggestion box|Suggestion box]]
+* [[Suppliers|Suppliers]]
 
 ### [[Health, Environment & Regulation|Health, Environment & Regulation]]
 
