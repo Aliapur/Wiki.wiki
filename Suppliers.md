@@ -1,4 +1,5 @@
 ### Granulators
+
 - [[Rubber powder & granulates|Rubber powder & granulates]]
 - [[Textile fibres|Textile fibres]]
 - [[Metallic wire|Metallic wire]]
@@ -11,3 +12,9 @@
 | Austria | [KIAS Recycling](http://www.kias-recycling.at/) |  |
 | Denmark |  | [Genan](http://www.genan.eu/) |
 | Netherlands |  | [Rumal](http://www.rumal.nl/en/) |
+
+### [[Encapsulated rubber granulates|encapsulated rubber granulates]]
+
+| Country | Working with Aliapur | Other granulators |
+|-|-|-|
+| Spain | [GMN](http://www.gmn.es/) |  |
