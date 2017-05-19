@@ -1,7 +1,7 @@
 **Handling of the materials**
 
 * Rubber powder & granulates are safe to manipulate with bare hands
-* The use of gloves is however recommended when manipulating the polyurethane binder
+* The use of gloves and safety glasses is recommended when manipulating the polyurethane binder
 
 **Disposal**
 
