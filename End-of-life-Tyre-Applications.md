@@ -21,6 +21,7 @@ Here is a list of applications that were developped using end-of-life tyres deri
 
 **Leasure**
 * [[Athletics tracks - sports facilities|Athletics tracks]]
+* [[Ballistic Rubber|Ballistic Rubber]]
 * [[Equestrian floors|Equestrian floors]]
 * [[Playgrounds|Playgrounds]]
 * [[Synthetic turf|Synthetic turf]]
