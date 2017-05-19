@@ -22,11 +22,7 @@ In this tutorial, the making of a simple moulded object is described.
 5. Press to obtain the desired density
 6. Wait at least 24 hours for the binder to set, and remove from the mould
 
-**Final result**
-
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200">
-
-**Note**
+**Notes**
 1. The resulting object will probably crumble a little. More solid moulded objects can be obtained if a pressure is applied onto the object during the setting period. This is for example used for [[the production of rubber tiles|Case study: Production of rubber tiles]]
 
 2. It is possible to accelerate the setting of the binder:
@@ -34,3 +30,6 @@ In this tutorial, the making of a simple moulded object is described.
 * By gently heating the mixture in the mould, at 50-60°C for a few hours (depending on the thickness of the moulded piece). Higher temperatures would decrease the setting time, but could results in unpleasant odours.
 * Chemical accelerators also exists ont the market, but they were not inculded in the starter kit.
 
+**Final result**
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200">
