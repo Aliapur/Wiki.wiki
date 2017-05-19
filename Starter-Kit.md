@@ -12,6 +12,8 @@ This beta version was designed to allow the makers to get familiar with the seco
 
 * **A polyurethane binder** to create moulded objects (1 kg can)
 
+[[More information|Starter kit: beta version]]
+
 ### Get started with it!
 
 **Tutorials**
