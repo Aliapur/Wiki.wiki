@@ -52,6 +52,7 @@ Polycyclic aromatic hydrocarbons (PAHs) are molecules that attract attention for
 * [Environmental and Health Impacts of Artificial Turf: A Review (Cheng et al., _Environ. Sci. Technol._, 2014)](http://dx.doi.org/10.1021/es4044193)
 * [Investigation of PAH and other hazardous contaminant occurrence in recycled tyre rubber surfaces. Case-study: restaurant playground in an indoor shopping centre (Celeiro et al., _International Journal of Environmental Analytical Chemistry_, 2014)](http://dx.doi.org/10.1080/03067319.2014.930847)
 * [Release of Polycyclic Aromatic Hydrocarbons and Heavy Metals from Rubber Crumb in Synthetic Turf Fields: Preliminary Hazard Assessment for Athletes (Marsili et al., _Journal of Environmental & Analytical Toxicology_, 2015)](http://dx.doi.org/10.4172/2161-0525.1000265)
+* [Assessing the environmental impact of shredded tires as embankment fill material (Hennebert et al., _Can. Geotech. J._, 2014)](http://dx.doi.org/10.1139/cgj-2013-0194)
 
 **2013**
 * [Review of the Human Health & Ecological Safety of Exposure to Recycled Tire Rubber found at Playgrounds and Synthetic Turf Fields (RMA, USA, 2013)](https://rma.org/sites/default/files/literature_review_0813.pdf)
