@@ -3,7 +3,7 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 
 This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ?
 
-For the moment, the Beta version is limited to French collaborative spaces only (fablab, hackerspace...) . If you are interested, please contact wiki@aliapur.fr and your demand will be assessed.
+For the moment, the Beta version is limited to French collaborative spaces only (fablab, hackerspace...) . If you are interested, please fill **[this form](https://aliapur.typeform.com/to/JcBKfs)**, or contact wiki@aliapur.fr with a description of your project, and your demand will be assessed.
 
 ### Content of the Beta version
 This beta version was designed to allow the makers to get familiar with the secondary raw materials obtained from used tyres, and create their first moulded objects.
