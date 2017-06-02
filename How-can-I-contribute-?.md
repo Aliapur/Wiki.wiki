@@ -8,8 +8,8 @@ The wiki is for now limited for editing to restricted users. However, your input
 
 **Using the GitHub interface**
 
-If you are a Github enthousiast, then you are probably familiar with the Pull Request functionnality. If not, you can create a GitHub account and use this tool to submit your contributions.
-This is the preferable option, because all Pull Requests are public.
+If you are a Github enthousiast, you can directly modify the content of the wiki, or use the Pull Request functionnality. 
+This is the preferable option!
 
 **By email**
 
