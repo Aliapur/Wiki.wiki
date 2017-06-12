@@ -27,4 +27,4 @@ If you are eager to manipulate the materials, Aliapur has developped a Beta vers
 
 ![](http://i.imgur.com/Z6IhoEW.jpg)
 
-<a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/3.0/fr/88x31.png" /></a><br />Ce(tte) œuvre est mise à disposition selon les termes de la <a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/">Licence Creative Commons Attribution 3.0 France</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/3.0/fr/88x31.png" /></a><br /><a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/">Licence Creative Commons Attribution 3.0 France</a>.
