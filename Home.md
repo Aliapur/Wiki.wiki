@@ -29,5 +29,3 @@ You can find out more about
 * [[How to shape these materials|Shaping & Transformation]]
 * [[Applications that were already developped|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
-
-<a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/3.0/fr/88x31.png" /></a><br /><a rel="license" href="http://creativecommons.org/licenses/by/3.0/fr/">Licence Creative Commons Attribution 3.0 France</a>.
