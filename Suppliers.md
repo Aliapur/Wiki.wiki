@@ -1,9 +1,4 @@
-### Granulators
-
-- [[Rubber powder & granulates|Rubber powder & granulates]]
-- [[Textile fibres|Textile fibres]]
-- [[Metallic wire|Metallic wire]]
-
+## Granulators
 | Country | Working with Aliapur | Other granulators |
 |-|-|-|
 | France | [Delta Gom](http://www.delta-gom.com/fr/)<br/>[HET](http://het-group.com/fr/mail/4-het-elastom%C3%A8res-sarl-dieuze)<br/>[Roll Gom](http://www.roll-gom.com/fr/) | |
@@ -13,7 +8,7 @@
 | Denmark |  | [Genan](http://www.genan.eu/) |
 | Netherlands |  | [Rumal](http://www.rumal.nl/en/) |
 
-### [[Encapsulated rubber granulates|encapsulated rubber granulates]]
+## [[Encapsulated rubber granulates|encapsulated rubber granulates]]
 
 | Country | Working with Aliapur | Other granulators |
 |-|-|-|
