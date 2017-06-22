@@ -1,16 +1,7 @@
-* Some details are missing ?
-
-* Corrections should be added ?
-
-* You want to submit your ideas for new products ?
-
-The wiki is for now limited for editing to restricted users. However, your input is valuable and your contribution can be included. How ?
-
-**Using the GitHub interface**
-
-If you are a Github enthousiast, you can directly modify the content of the wiki, or use the Pull Request functionnality. 
-This is the preferable option!
-
-**By email**
-
-If you do not wish to use GitHub, you can also send an email to wiki@aliapur.fr, and if it is relevant, we will include your contribution.
+## Share your ideas, creations and advices 
+* **IMPROVE the wiki with advices about the process, the reuses, the technical precision for the material...**
+> You begin with github ? [Try the 10min read tutorial](https://guides.github.com/activities/hello-world/)
+> If no one of these solutions fills to you, send us a mail with your contribution
+* **"CREATE a new file" in MarkDown (.md) on github.com/Aliapur/Wiki with the documentation of your creation and commit it** (you will be able to improve it later) 
+> [Click here to begin with the MarkDown language](https://guides.github.com/features/mastering-markdown/)
+* **By email wiki@aliapur.fr** if no one of these solutions fills to you, you can send us a mail with your contributions
