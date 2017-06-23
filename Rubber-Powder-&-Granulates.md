@@ -3,12 +3,12 @@ The only difference between powder and granulates is the granulometry, and here 
 * For granulates, the size of the pieces varies between 0.8 and 20 mm
 * For powder, the size of the particles varies between 10 µm and 0.8 mm
 
-**Granulates:**
+### **Granulates**
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Granulate_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Granulate_2.jpg" height="300">
 
-**Powder:**
+### **Powder**
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Powder_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Rubber/Powder_2.jpg" height="300">
@@ -120,3 +120,20 @@ composition.
 -   Fluorine (F)
 
 -   Thallium (Tl)
+
+# Suppliers
+## Granulators
+| Country | Working with Aliapur | Other granulators |
+|-|-|-|
+| France | [Delta Gom](http://www.delta-gom.com/fr/)<br/>[HET](http://het-group.com/fr/mail/4-het-elastom%C3%A8res-sarl-dieuze)<br/>[Roll Gom](http://www.roll-gom.com/fr/) | |
+| Spain | [GMN](http://www.gmn.es/) |  |
+| Germany |  | [PVP Triptis](http://www.pvp-gummi.de/)<br/>[Genan](http://www.genan.eu/) |
+| Austria | [KIAS Recycling](http://www.kias-recycling.at/) |  |
+| Denmark |  | [Genan](http://www.genan.eu/) |
+| Netherlands |  | [Rumal](http://www.rumal.nl/en/) |
+
+## [[Encapsulated rubber granulates|encapsulated rubber granulates]]
+
+| Country | Working with Aliapur | Other granulators |
+|-|-|-|
+| Spain | [GMN](http://www.gmn.es/) |  |
