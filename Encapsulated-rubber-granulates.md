@@ -1,4 +1,4 @@
-[[Rubber granulates|Rubber powder & granulates]] can be coated using a polyurethane binder and a pigment.
+Rubber granulates can be coated using a polyurethane binder and a pigment.
 
 These granulates are mainly used as a colored infill in [[synthetic turfs|synthetic turf]].
 
