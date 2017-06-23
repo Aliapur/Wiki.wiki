@@ -8,9 +8,10 @@
 * To be open source
 
 ## Aliapur's Starter Kit
-Aliapur has developped a Beta version of its Starter Kit to prototype objects by moulding them. Also you can create coverings. It is now available for free (France only).
+Aliapur has developed a Beta version of its Starter Kit to prototype objects by molding them. Also you can create coverings. It is now available for free (France only).
 The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities !
 
+### Contents of the Starter Kit
 * Rubber powder & granulates - from 0 to 0.8mm, from 1 to 3mm and from 3 to 6mm (each 1kg)
 * A polyurethane binder (1 kg can)
 ***
@@ -20,12 +21,10 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 
 [<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_yt_miniature.jpg" height="300">](https://youtu.be/61sySciHgds)
 
-# **[Fill the form to receive your kit](https://aliapur.typeform.com/to/JcBKfs)**
+# **[Click here and fill the form to receive your kit](https://aliapur.typeform.com/to/JcBKfs)**
 
-## You are a maker?
-
-You can find out more about
+## You want to go further ? Find out more about
+* [[End-of-life-Tyre-Applications that already exist|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
 * [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
 * [[How to shape these materials|Shaping & Transformation]]
-* [[Applications that were already developped|End-of-life-Tyre-Applications]]
-* [[Ideas that were suggested during brainstormings|Suggestion box]]
