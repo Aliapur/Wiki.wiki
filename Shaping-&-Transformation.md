@@ -1,15 +1,21 @@
-### [[Whole tyres|Whole tyres]]
+## [[Whole tyres|Whole tyres]]
+End-of-life tyres can mainly be used whole in the fields of energy recovery or public works.
 
-*   [[Shredding|Shredding]]<br>
-Process to cut a whole tyre into raw pieces, named [[shreds|Shred]]
+## [[Shred|Shred]]
+Shredding is the process to cut a whole tyre into raw pieces, called shreds<br>
+The necessary force to cut a tyre is important, and requires industrial equipment. 
 
-### [[Shred|Shred]]
+## Granulation
+It is the process to separate the different components of tyres
+  * Rubber in Powder & Granulates
+  * [[Metallic wires|Metallic Wire]]
+  * [[Textile fibres|Textile fibres]]<br>
 
-* [[Granulation|Granulation]]<br>
-Process to separate the different components of tyres: [[rubber|Rubber Powder & Granulates]], [[metallic wire|Metallic Wire]] and [[textile fibres|Textile fibres]]
+Different technologies are currently used, and they operate either at ambient temperature or at low temperature (cryogenic process).
 
 ### [[Powder & Granulates|Rubber Powder & Granulates]]
-Rubber granulates have quite different properties from plastics or virgin rubber for example. This is due to the way tyres are made. More information about the origin and the resulting properties on [[this specific article|Rubber from tyre : specificities]]. Here is a list of different techniques that can be used to transform or work with rubber granulates and powder:
+Rubber granulates have quite different properties from plastics or virgin rubber for example. This is due to the way tyres are made. More informations about the origin and the resulting properties on [[this specific article|Rubber from tyre : specificities]].<br>
+Here is a list of different techniques that can be used to transform or work with rubber granulates and powder:
 
 * [[Compression|Shaping : compression]]<br>
 Use of a mechanical force to create compressed rubber mats
@@ -22,4 +28,4 @@ Breaking of the reticulated network to retrieve "virgin" rubber
 * [[Colouring|Shaping : colouring]]<br>
 Changing the appearance of the black tyre rubber
 
-### [[Get started with the Beta starter kit|Starter kit: first steps]]
+### [[Get started with the Beta starter kit|Starter kit]]
