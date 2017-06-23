@@ -1,14 +1,19 @@
-### [[Home|Home]]
+## [[Home|Home]]
 
-### [[Let's Make|Let's Make]]
-* [[Starter Kit|Starter Kit]]
-* [[Shaping the material|Shaping & Transformation]]
+## Starter Kit
+* [[What is it ?|Starter Kit]]
+* [[First steps with the kit|Starter kit: first moulded object]]
+* [[Precautions|Starter kit: Precaution]]
+* [[Examples of objects created with th kit|Starter kit: sample objects]]
 * [[Suggestion box|Suggestion box]]
-* [[Suppliers|Suppliers]]
 
+### [[How can I contribute ?|How can I contribute ?]]
+
+## Used Tyre Recovery
+### [[Organization of the recovery and the recycling|Used Tyre Recovery]]
+### [[Shaping the material|Shaping & Transformation]]
 ### [[Existing applications|End of life Tyre Applications]]
-
-### [[Used Tyre Recovery|Used Tyre Recovery]]
+### Applications for...
 * [[Whole tyre|Whole tyres]]
 * [[Shred|Shred]]
 * [[Powder & granulates|Rubber powder & granulates]]
@@ -16,6 +21,4 @@
 * [[Metallic wires|Metallic Wire]]
 
 ### [[Health, Environment & Regulation|Health, Environment & Regulation]]
-
-### [[Contribute|How can I contribute ?]]
  
