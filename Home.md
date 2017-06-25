@@ -25,6 +25,10 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 
 # **[Click here and fill the form to receive your kit](https://aliapur.typeform.com/to/JcBKfs)**
 
+## Explore what has been done by the community with the starter kit and add your own documentation of creations 
+* [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
+* ... **edit the wiki (top right of this page) to add the link of your documents/photos/tutorials...**
+
 ## You want to go further ? Find out more about
 * [[End-of-life-Tyre-Applications that already exist|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
