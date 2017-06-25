@@ -1,9 +1,11 @@
 ### Aliapur has developped a Beta version of its Starter Kit
-The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities !
+The aim is to provide the curious makers with samples of raw recycled materials, so that can **create their first objects and imagine new possibilities** !
 
 This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ?
 
-For the moment, the Beta version is limited to French collaborative spaces only (fablab, hackerspace...) . If you are interested, please fill **[this form](https://aliapur.typeform.com/to/JcBKfs)**, or contact wiki@aliapur.fr with a description of your project, and your demand will be assessed.
+For the moment, the Beta version is limited to French collaborative spaces only (fablab, makerspace, workshops...) . If you are interested, please fill **[this form](https://aliapur.typeform.com/to/JcBKfs)**, or contact wiki@aliapur.fr with a description of your project, and your demand will be assessed.
+
+### **[Join the Facebook group to exchange with the community of users](https://www.facebook.com/groups/638439859686467/)**
 
 ### Content of the Beta version
 This beta version was designed to allow the makers to get familiar with the secondary raw materials obtained from used tyres, and create their first moulded objects.
@@ -24,8 +26,8 @@ This beta version was designed to allow the makers to get familiar with the seco
 Stobielast S133.00
 
 ### Get started with it ? [Fill the form to receive your kit !](https://aliapur.typeform.com/to/JcBKfs) 
-
-**Tutorials**
+---
+## **Tutorials**
 
 * [[Create you first moulded object|Starter kit: first moulded object]]
 
@@ -33,15 +35,12 @@ Stobielast S133.00
 
 * If you are equipped with an hydraulic press, you can easily create compressed moulded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
 
-**[[Examples of what can be done|Starter kit: sample objects]]**
+### **[[Sample objects done with the stater kit|Starter kit: sample objects]]**
 
-**[[Precaution|Starter kit: precaution]]**
+### **[[Precaution|Starter kit: precaution]]**
 
-### Want to go further ?
-* Discover [[other ways to transform the granulates|Shaping & Transformation]]
-* See what [[products|End of life Tyre Applications]] are already made using thes secondary materials
-* Get inspired by [[the ideas|Suggestion box]] that were suggested by the community, or share yours !
-* Contact your [[local supplier|suppliers]]
-
-
-
+## You want to go further ? Find out more about
+* [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
+* [[How to shape these materials|Shaping & Transformation]]
