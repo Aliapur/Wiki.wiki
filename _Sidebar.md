@@ -1,5 +1,5 @@
 ## [[Home|Home]]
-
+### [Version française](https://github.com/Aliapur/WikiFr/wiki)
 ## Starter Kit
 * [[What is it ?|Starter Kit]]
 * [[First steps with the kit|Starter kit: first moulded object]]
