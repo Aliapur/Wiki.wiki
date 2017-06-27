@@ -11,8 +11,6 @@
 Aliapur has developed a Beta version of its Starter Kit to prototype objects by molding them. Also you can create coverings. It is now available for free (France only).
 The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities !
 
-### **[Join the Facebook group to exchange with the community of users](https://www.facebook.com/groups/638439859686467/)**
-
 ### Contents of the Starter Kit
 * Rubber powder & granulates - from 0 to 0.8mm, from 1 to 3mm and from 3 to 6mm (each 1kg)
 * A polyurethane binder (1 kg can)
@@ -28,6 +26,8 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 ## Explore what has been done by the community with the starter kit and add your own documentation of creations 
 * [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
 * ... **edit the wiki (top right of this page) to add the link of your documents/photos/tutorials...**
+
+### **[Join the Facebook group to exchange with the community of users](https://www.facebook.com/groups/638439859686467/)**
 
 ## You want to go further ? Find out more about
 * [[End-of-life-Tyre-Applications that already exist|End-of-life-Tyre-Applications]]
