@@ -1,6 +1,8 @@
 ### Aliapur has developped a Beta version of its Starter Kit
 The aim is to provide the curious makers with samples of raw recycled materials, so that can **create their first objects and imagine new possibilities** !
 
+![](http://i.imgur.com/H9ap7rc.jpg)
+
 This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ?
 
 For the moment, the Beta version is limited to French collaborative spaces only (fablab, makerspace, workshops...) . If you are interested, please fill **[this form](https://aliapur.typeform.com/to/JcBKfs)**, or contact wiki@aliapur.fr with a description of your project, and your demand will be assessed.
