@@ -1,7 +1,7 @@
 ## [[Home|Home]]
 ### [Version française](https://github.com/Aliapur/WikiFr/wiki)
 ## Starter Kit
-* [[What is it ?|Starter Kit]]
+* [[The kit|Starter Kit]]
 * [[First steps with the kit|Starter kit: first moulded object]]
 * [[Precautions & toxicity ?|Starter kit: Precaution]]
 * [[Examples of objects created with th kit|Starter kit: sample objects]]
