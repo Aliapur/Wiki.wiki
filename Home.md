@@ -14,8 +14,6 @@ Aliapur has developed a Beta version of its Starter Kit to prototype objects by 
 * [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
 * ... **edit the wiki (top right of this page) to add the link of your documents/photos/tutorials (you need a github account)...**
 
-### **[Join the Facebook group to exchange with the community of users](https://www.facebook.com/groups/638439859686467/)**
-
 ## You want to go further ? Find out more about
 * [[End-of-life-Tyre-Applications that already exist|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
