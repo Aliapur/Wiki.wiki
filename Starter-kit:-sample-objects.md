@@ -1,3 +1,9 @@
+**Keel**
+
+cf https://fr.wikipedia.org/wiki/M%C3%B6lkky
+
+<img src="https://framapic.org/IwksVm92n3p5/2vsJJC2vgnzz" height="300">
+
 **Bottle**
 
 A plastic bottle is filled with a powder and binder mixture, and then the plastic is removed.
