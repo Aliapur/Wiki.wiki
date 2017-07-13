@@ -11,4 +11,6 @@
 
 * **By email wiki@aliapur.fr** if no one of these solutions fills to you, you can send us a mail with your contributions
 
+### And join the [dedicated Facebook group](https://www.facebook.com/groups/638439859686467/) to exchange with the community
+
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/banniere1.png" width="800">
