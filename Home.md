@@ -12,7 +12,7 @@ Aliapur has developed a Beta version of its Starter Kit to prototype objects by 
 
 #### Explore what has been done by the community with the kit and add your own creations 
 * [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
-* ... **edit the wiki (top right of this page) to add the link of your documents/photos/tutorials (you need a github account)...**
+* ... *edit the wiki (top right of this page if you have a GitHub account) to add the link of your documents/photos/tutorials* ...
 *  [See more on the dedicated Facebook group](https://www.facebook.com/groups/638439859686467/)
 
 ---
