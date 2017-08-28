@@ -10,6 +10,8 @@ For the moment, the Beta version is limited to French collaborative spaces only 
 ### Content of the Beta version
 This beta version was designed to allow the makers to get familiar with the secondary raw materials obtained from used tyres, and create their first moulded objects.
 
+> Standard proportion : 2 tbsp. of polyurethane binder for 100g of granulates or powder
+
 * **[[Rubber powder & granulates|Rubber powder & granulates]]**
 
 | **Size** (1kg each)           | from 3 to 6 mm          | from 1 to 3 mm   |  from 0 to 0.8 mm    |                                                        
