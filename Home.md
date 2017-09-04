@@ -8,12 +8,17 @@
 <img src="http://i.imgur.com/Z6IhoEW.jpg" height="400">
 
 ## Aliapur's Starter Kit
-Aliapur has developed a Beta version of its Starter Kit to prototype objects by molding them. The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities ! Find more about [[the kit|Starter Kit]]
+Aliapur has developed a Beta version of its Starter Kit to prototype objects by molding them. The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities ! 
 
-#### Explore what has been done by the community with the kit and add your own creations 
-* [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
-* ... *edit the wiki (top right of this page if you have a GitHub account) to add the link of your documents/photos/tutorials* ...
-*  [See more on the dedicated Facebook group](https://www.facebook.com/groups/638439859686467/)
+<img src="http://i.imgur.com/H9ap7rc.jpg" width="600">
+
+The materials have **very interesting characteristics** : 
+* It can be **permeable or impermeable**, it depends of the size of the granulate and of the quantity of binder. It does not pollute the water passing through.
+* It **absorbs shocks** and **limits vibrations**
+* It is **anti-skid**
+* It is **rot-proof**
+
+=> [[Find more about the kit|Starter Kit]]
 
 ---
 
