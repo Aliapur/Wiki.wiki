@@ -31,6 +31,5 @@ Changing the appearance of the black tyre rubber
 ### [[Get started with the starter kit|Starter kit]]
 
 ## You want to go further ? Find out more about 
-* [[Shaping the material|Shaping & Transformation]]
 * [[Existing applications|End of life Tyre applications]]
 
