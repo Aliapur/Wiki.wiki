@@ -18,9 +18,9 @@ This beta version was designed to allow the makers to get familiar with the seco
 |-------------------------------|-------------------------------|-------------------------------|-------------------------------|
 | **Density**                   | ~0.48 g.cm<sup>-3</sup> | ~0.43 g.cm<sup>-3</sup>  | ~0.40 g.cm<sup>-3</sup> |
 
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_3_6_mm.jpg" height="300">
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_1_3_mm.JPG" height="300">
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/powder_08_mm.JPG" height="300"> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/stobielast_binder.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_3_6_mm.jpg" height="200">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_1_3_mm.JPG" height="200">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/powder_08_mm.JPG" height="200"> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/stobielast_binder.jpg" height="200">
 
 ### Get started with it ? [Fill the form to receive your kit !](https://aliapur.typeform.com/to/JcBKfs) 
 ---
