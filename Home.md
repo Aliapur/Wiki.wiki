@@ -10,7 +10,7 @@
 ## Aliapur's Starter Kit
 Aliapur has developed a Beta version of its Starter Kit to prototype objects by molding them. The aim is to provide the curious makers with samples of raw recycled materials, so that can create their first objects and imagine new possibilities ! 
 
-<img src="http://i.imgur.com/H9ap7rc.jpg" width="600">
+<img src="http://i.imgur.com/H9ap7rc.jpg" width="300">
 
 The materials have **very interesting characteristics** : 
 * It can be **permeable or impermeable**, it depends of the size of the granulate and of the quantity of binder. It does not pollute the water passing through.
