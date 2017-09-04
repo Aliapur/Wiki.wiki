@@ -43,3 +43,8 @@ If a product in this list already exists, feel free to modify the corresponding 
 * Bike seat
 * Knee/elbow protections
 
+## You want to go further ? Find out more about
+* [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
+* [[How to shape these materials|Shaping & Transformation]]
+
