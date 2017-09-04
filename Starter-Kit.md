@@ -12,7 +12,7 @@ This beta version was designed to allow the makers to get familiar with the seco
 
 > Standard proportion : 2 tbsp. of polyurethane binder for 100g of granulates or powder
 
-* **[[Rubber powder & granulates|Rubber powder & granulates]]**
+* **[[Rubber powder & granulates|Rubber powder & granulates]]** ; **A polyurethane binder** to create molded objects (1 kg can)
 
 | **Size** (1kg each)           | from 3 to 6 mm          | from 1 to 3 mm   |  from 0 to 0.8 mm    |                                                        
 |-------------------------------|-------------------------------|-------------------------------|-------------------------------|
@@ -20,14 +20,14 @@ This beta version was designed to allow the makers to get familiar with the seco
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_3_6_mm.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/granulates_1_3_mm.JPG" height="300">
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/powder_08_mm.JPG" height="300">
-
-* **A polyurethane binder** to create moulded objects (1 kg can)
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/stobielast_binder.jpg" height="300">
-
-Stobielast S133.00
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/powder_08_mm.JPG" height="300"> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/stobielast_binder.jpg" height="300">
 
 ### Get started with it ? [Fill the form to receive your kit !](https://aliapur.typeform.com/to/JcBKfs) 
+---
+#### Explore what has been done by the community with the kit and add your own creations 
+* [Rennes OSCE days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
+* ... *edit the wiki (top right of this page if you have a GitHub account) to add the link of your documents/photos/tutorials* ...
+*  [See more on the dedicated Facebook group](https://www.facebook.com/groups/638439859686467/)
 ---
 ## **Tutorials**
 
