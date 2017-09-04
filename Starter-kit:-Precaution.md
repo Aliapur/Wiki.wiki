@@ -25,3 +25,18 @@ Some elements, like zinc, can leach into the rain water. However the measured co
 The emission of Volatile Organic Compounds (VOCs) was also assessed :
 > In conclusion to its study, the INERIS stipulates that the health risks associated with the inhalation of VOC and aldehydes emitted by artificial surfaces on pitches in outdoor situations give no actual cause for concern as regards human health.
 
+## **First steps with the kit**
+
+### **[[Precaution|Starter kit: precaution]]**
+
+### **[[Create you first molded object|Starter kit: first moulded object]]**
+### [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200"> <img src="http://i.imgur.com/6PfLJpd.jpg" height="200">
+
+## You want to go further ? Find out more about
+* [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
+* [[How to shape these materials|Shaping & Transformation]]
+
