@@ -28,4 +28,9 @@ Breaking of the reticulated network to retrieve "virgin" rubber
 * [[Colouring|Shaping : colouring]]<br>
 Changing the appearance of the black tyre rubber
 
-### [[Get started with the Beta starter kit|Starter kit]]
+### [[Get started with the starter kit|Starter kit]]
+
+## You want to go further ? Find out more about 
+* [[Shaping the material|Shaping & Transformation]]
+* [[Existing applications|End of life Tyre applications]]
+
