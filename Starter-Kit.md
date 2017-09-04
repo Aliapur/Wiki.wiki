@@ -4,7 +4,8 @@ The aim is to provide the curious makers with samples of raw recycled materials,
 The materials have **very interesting characteristics** : 
 * It can be **permeable or impermeable**, it depends of the size of the granulate and of the quantity of binder. It does not pollute the water passing through.
 * It **absorbs shocks** and **limits vibrations**
-* It is **anti-skid** 
+* It is **anti-skid**
+* It is rotproof
 
 <img src="http://i.imgur.com/H9ap7rc.jpg" width="600">
 
