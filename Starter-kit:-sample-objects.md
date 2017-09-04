@@ -35,3 +35,9 @@ Using moulds with different shapes.
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/heart_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/star_1.jpg" height="300">
+
+## You want to go further ? Find out more about
+* [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
+* [[How to shape these materials|Shaping & Transformation]]
