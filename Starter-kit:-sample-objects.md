@@ -1,8 +1,7 @@
 **Keel**
+### [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
 
-cf https://fr.wikipedia.org/wiki/M%C3%B6lkky
-
-<img src="https://framapic.org/IwksVm92n3p5/2vsJJC2vgnzz" height="300">
+<img src="http://i.imgur.com/6PfLJpd.jpg" height="300">
 
 **Rug**
 
@@ -37,6 +36,8 @@ Using moulds with different shapes.
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/star_1.jpg" height="300">
 
 * If you are equipped with an hydraulic press, you can easily create compressed molded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
+
+### [[Find other ideas in the suggestion box|Suggestion box]]
 
 ## You want to go further ? Find out more about
 * [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
