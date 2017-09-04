@@ -1,14 +1,19 @@
 ### Aliapur has developped a Beta version of its Starter Kit
 The aim is to provide the curious makers with samples of raw recycled materials, so that can **create their first objects and imagine new possibilities** !
 
+The materials have **very interesting characteristics** : 
+* It can be **permeable or impermeable**, it depends of the size of the granulate and of the quantity of binder. It does not pollute the water passing through.
+* It **absorbs shocks** and **limits vibrations**
+* It is **anti-skid** 
+
 <img src="http://i.imgur.com/H9ap7rc.jpg" width="600">
 
-This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ?
+This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ? Send us your advices at wiki(at)aliapur.fr
 
 For the moment, the Beta version is limited to French collaborative spaces only (fablab, makerspace, workshops...) . If you are interested, please fill **[this form](https://aliapur.typeform.com/to/JcBKfs)**, or contact wiki@aliapur.fr with a description of your project, and your demand will be assessed.
 
 ### Content of the Beta version
-This beta version was designed to allow the makers to get familiar with the secondary raw materials obtained from used tyres, and create their first moulded objects.
+This beta version was designed to allow the makers to get familiar with the secondary raw materials obtained from used tyres, and create their first molded objects.
 
 > Standard proportion : 2 tbsp. of polyurethane binder for 100g of granulates or powder
 
@@ -32,10 +37,10 @@ Stobielast S133.00
 ## **Tutorials**
 
 * [[Create you first moulded object|Starter kit: first moulded object]]
+* [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
+* If you are equipped with an hydraulic press, you can easily create compressed molded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
 
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200">
-
-* If you are equipped with an hydraulic press, you can easily create compressed moulded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200"> <img src="http://i.imgur.com/6PfLJpd.jpg" height="200">
 
 ### **[[Sample objects done with the stater kit|Starter kit: sample objects]]**
 
