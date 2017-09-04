@@ -33,3 +33,13 @@ In this tutorial, the making of a simple moulded object is described.
 **Final result**
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200">
+
+### **[[Sample objects done with the stater kit|Starter kit: sample objects]]**
+### [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
+<img src="http://i.imgur.com/6PfLJpd.jpg" height="200">
+
+## You want to go further ? Find out more about
+* [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
+* [[Ideas that were suggested during brainstormings|Suggestion box]]
+* [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
+* [[How to shape these materials|Shaping & Transformation]]
