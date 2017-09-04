@@ -1,12 +1,6 @@
 ### Aliapur has developped a Beta version of its Starter Kit
 The aim is to provide the curious makers with samples of raw recycled materials, so that can **create their first objects and imagine new possibilities** !
 
-The materials have **very interesting characteristics** : 
-* It can be **permeable or impermeable**, it depends of the size of the granulate and of the quantity of binder. It does not pollute the water passing through.
-* It **absorbs shocks** and **limits vibrations**
-* It is **anti-skid**
-* It is **rotproof**
-
 <img src="http://i.imgur.com/H9ap7rc.jpg" width="600">
 
 This is Beta version, so the input of the first users will be very valuable for the next versions. What should be added ? What complementary information would you need ? Send us your advices at wiki(at)aliapur.fr
