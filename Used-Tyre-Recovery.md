@@ -29,3 +29,7 @@ Energy recovery is essentially the use of end-of-life tyre shred or whole tyres 
 ### Summary (Aliapur, 2016)
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_valorisation_2016.jpg" width="400">
+
+## You want to go further ? Find out more about 
+* [[Shaping the material|Shaping & Transformation]]
+* [[Existing applications|End of life Tyre applications]]
