@@ -29,17 +29,14 @@ This beta version was designed to allow the makers to get familiar with the seco
 * ... *edit the wiki (top right of this page if you have a GitHub account) to add the link of your documents/photos/tutorials* ...
 *  [See more on the dedicated Facebook group](https://www.facebook.com/groups/638439859686467/)
 ---
-## **Tutorials**
-
-* [[Create you first moulded object|Starter kit: first moulded object]]
-* [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
-* If you are equipped with an hydraulic press, you can easily create compressed molded objects: get inspired by [[the production of rubber tiles|Case study: Production of rubber tiles]]
-
-<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200"> <img src="http://i.imgur.com/6PfLJpd.jpg" height="200">
-
-### **[[Sample objects done with the stater kit|Starter kit: sample objects]]**
+## **First steps with the kit**
 
 ### **[[Precaution|Starter kit: precaution]]**
+
+### **[[Create you first molded object|Starter kit: first moulded object]]**
+### [Tutorial to create a keel of Mölkky (french)](https://hackmd.io/s/HyYIneGB-#)
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200"> <img src="http://i.imgur.com/6PfLJpd.jpg" height="200">
 
 ## You want to go further ? Find out more about
 * [[End-of-life tyre applications that already exist|End-of-life-Tyre-Applications]]
