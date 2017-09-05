@@ -24,4 +24,4 @@ In this system, a legal framework sets the objectives to be met but does not des
 
 [[https://github.com/Aliapur/Wiki/blob/master/pictures/System/systems_europe.jpg]]
 
-<= [[BACK|Used-Tyre-Recovery]]
+<= [[BACK|Used-Tyre-Recovery#Three different ways to recycle used tyres]]
