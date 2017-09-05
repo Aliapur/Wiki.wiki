@@ -1,8 +1,9 @@
 ## Organization of the recovery
 Used tyres can be collected using different systems. In France, it is a producer responsibility: the manufacturers and importers of new tyres take responsibility for collecting, recovering and recycling them.  They have thus created dedicated eco-organisations like Aliapur, which collect an eco-contribution for each new tyre.
 
-Learn more about the recovery is organized by Aliapur:
-* [[The life of a tyre in France|Aliapur: the life of used tyres]]
+Learn more about the recovery :
+* The life of a tyre in France 
+[[https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_system.jpg]]
 * Name and location of [[collectors|Aliapur: used tyre collectors in France]] and [[transformation plants|Aliapur: transformation plants in France]]
 
 The system is not the same in every country, for example [[in Europe different systems|Management of used tyres in Europe]] coexist.
