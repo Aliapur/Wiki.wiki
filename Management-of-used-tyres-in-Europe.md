@@ -22,6 +22,6 @@ In this system, the State sets the amount of a tax that is used to finance the r
 
 In this system, a legal framework sets the objectives to be met but does not designate those responsible. All the operators in the chain of collection and recovery of used tyres are thus in competition with one another. They are also free to cooperate with each other to promote recovery practices at optimal cost.
 
-<= [[BACK|Used-Tyre-Recovery]]
-
 [[https://github.com/Aliapur/Wiki/blob/master/pictures/System/systems_europe.jpg]]
+
+<= [[BACK|Used-Tyre-Recovery]]
