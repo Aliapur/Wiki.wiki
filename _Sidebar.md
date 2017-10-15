@@ -12,15 +12,15 @@
 ---
 ## Used Tyre Recovery
 * [[Organization of the recovery and the recycling|Used Tyre Recovery]]
-* [[Shaping the material|Shaping & Transformation]]
+* [[Shaping the material|Shaping and Transformation]]
 * [[Existing applications|End of life Tyre Applications]]
 
 ### Applications for...
 * [[Whole tyre|Whole tyres]]
 * [[Shred|Shred]]
-* [[Powder & granulates|Rubber powder & granulates]]
+* [[Powder & granulates|Rubber powder and granulates]]
 * [[Textile fibres|Textile fibres]]
 * [[Metallic wires|Metallic Wire]]
 
-### [[Health, Environment & Regulation|Health, Environment & Regulation]]
+### [[Health, Environment & Regulation|Health, Environment and Regulation]]
  
