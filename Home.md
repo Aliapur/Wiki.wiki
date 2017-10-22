@@ -26,7 +26,7 @@ The materials have **very interesting characteristics** :
 * [[End-of-life-Tyre-Applications that already exist|End-of-life-Tyre-Applications]]
 * [[Ideas that were suggested during brainstormings|Suggestion box]]
 * [[The raw materials at your disposal|Used tyre recovery#material-recycling]]
-* [[How to shape these materials|Shaping & Transformation]]
+* [[How to shape these materials|Shaping and Transformation]]
 
 ![OpenWaste](https://github.com/Aliapur/Wiki/blob/master/pictures/banniere1.png)
 
