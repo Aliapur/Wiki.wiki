@@ -1,6 +1,6 @@
 ### Principle
 Granulation consists in the very fine shredding of the rubber in end-of-life tyres, ans results in the separation of the different components of the tyre:
-* [[Rubber powder & granulates|Rubber Powder & Granulates]]
+* [[Rubber powder & granulates|Rubber Powder and Granulates]]
 * [[Textile fibres|Textile fibres]]
 * [[Metallic wires|Metallic wire]]
 
@@ -9,4 +9,4 @@ Different technologies are currently used, and they operate either at ambient te
 
 ***
 
-**See other [[shaping & transformation possibilities|Shaping & Transformation]]**.
+**See other [[shaping & transformation possibilities|Shaping and Transformation]]**.
