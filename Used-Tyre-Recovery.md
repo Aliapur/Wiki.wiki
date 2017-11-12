@@ -19,8 +19,8 @@ Material recycling is processing and transforming end-of-life tyres, making poss
 5 kind of products:
 
 * [[Shred|Shred]]
-* [[Rubber granulates|Rubber Powder & Granulates]]
-* [[Rubber powder|Rubber Powder & Granulates]]
+* [[Rubber granulates|Rubber Powder and Granulates]]
+* [[Rubber powder|Rubber Powder and Granulates]]
 * [[Textile fibres|Textile fibres]]
 * [[Metallic wires|Metallic Wire]]
 
