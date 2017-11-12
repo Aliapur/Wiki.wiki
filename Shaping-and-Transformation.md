@@ -13,7 +13,7 @@ It is the process to separate the different components of tyres
 
 Different technologies are currently used, and they operate either at ambient temperature or at low temperature (cryogenic process).
 
-### [[Powder & Granulates|Rubber Powder & Granulates]]
+### [[Powder & Granulates|Rubber Powder and Granulates]]
 Rubber granulates have quite different properties from plastics or virgin rubber for example. This is due to the way tyres are made. More informations about the origin and the resulting properties on [[this specific article|Rubber from tyre : specificities]].<br>
 Here is a list of different techniques that can be used to transform or work with rubber granulates and powder:
 
