@@ -1,4 +1,4 @@
-Once mixed with binders or resins, [[granulate|Rubber Powder & Granulates]] has many applications in moulded objects, particularly in the field of urban furniture. The objects can thus become speed bumps, bases for signs, and organisation accessories for cycle tracks, etc.
+Once mixed with binders or resins, [[granulate|Rubber Powder and Granulates]] has many applications in moulded objects, particularly in the field of urban furniture. The objects can thus become speed bumps, bases for signs, and organisation accessories for cycle tracks, etc.
 
 If granulate is shredded even more finely and carefully in order to remove all trace of humidity, it becomes tyre powder. This powder is combined with a vulcanising agent, then homogenized in mixers. The mixture is then poured into preformed presses and vulcanised in the form of long strips. This method is essentially used to manufacture the wheels on waste containers, as well as castors for scaffolding, wheelbarrows, hand trolleys or high pressure cleaners.
 
