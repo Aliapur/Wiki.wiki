@@ -1,6 +1,6 @@
 The textile fibres from tyres are obtained during the [[granulation process|Granulation]].
 
-For [[end-of-life tyre granulate|Rubber Powder & Granulates]] to be recycled in the various industrial production sectors, it must be of constant, optimal quality. After the successive shredding phases, the textile fibres are removed from the granulate by aspiration following separation. The weight of the fibres is no more than 6% of the total weight of the tyre, whether it is a passenger vehicle or heavy goods vehicle tyre.
+For [[end-of-life tyre granulate|Rubber Powder and Granulates]] to be recycled in the various industrial production sectors, it must be of constant, optimal quality. After the successive shredding phases, the textile fibres are removed from the granulate by aspiration following separation. The weight of the fibres is no more than 6% of the total weight of the tyre, whether it is a passenger vehicle or heavy goods vehicle tyre.
 
 At the moment they are currently used in energy recovery, but studies are currently in progress to develop new recycling methods for these textile fibres.
 
