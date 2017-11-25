@@ -2,7 +2,7 @@
 Shock absorbing seal for the protection of solar panels.
 
 ### Product
-Molded [[rubber powder|Rubber powder & granulates]]
+Molded [[rubber powder|Rubber powder and granulates]]
 
 ### Interesting features
 * Protection during installation, displacement, thermal dilatation and removal of solar panels
