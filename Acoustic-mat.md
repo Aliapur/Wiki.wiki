@@ -1,5 +1,5 @@
 ### Description of the product
-The purpose is to use the sound dampening properties of [[rubber powder or granulates|Rubber powder & granulates]] to manufacture acoustic mats against impact sounds.
+The purpose is to use the sound dampening properties of [[rubber powder or granulates|Rubber powder and granulates]] to manufacture acoustic mats against impact sounds.
 
 ### Manufacturing
 Several technologies can be used to produce acoustic mats from rubber powder or granulates:
