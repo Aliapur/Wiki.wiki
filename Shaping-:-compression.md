@@ -1,5 +1,5 @@
 ### End-of-life tire derived product
-[[Rubber powder or granulates|Rubber powder & granulates]]
+[[Rubber powder or granulates|Rubber powder and granulates]]
 
 ### Description
 Rubber particules are compressed (alone or in combination with a polyurethane binder) in a mould with the desired shape. The applied pressure can vary, leading to different porosities and densities, depending on the final application.
