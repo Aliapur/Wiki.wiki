@@ -3,6 +3,8 @@ In this tutorial, the making of a simple moulded object is described.
 
 **Video tutorial**
 
+**fdfsdfsd**
+
 [<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_yt_miniature.jpg" height="200">](https://youtu.be/61sySciHgds)
 
 **Material**
